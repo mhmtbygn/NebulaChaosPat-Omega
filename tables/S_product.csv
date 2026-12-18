@@ -1,0 +1,22 @@
+Setting,Compared with,"Q obs, product weights","Product weights minus comparison, median [95% CI]",P
+"Development, observed initial state",No tensor,0.085,"0.088 [0.082, 0.093]",< 0.001
+"Development, observed initial state",Structure tensor,0.085,"-0.005 [-0.014, 0.004]",0.280
+"Development, observed initial state",Original M8,0.085,"0.036 [0.031, 0.039]",< 0.001
+"Development, observed initial state",Full proposed,0.085,"0.038 [0.029, 0.047]",< 0.001
+"Development, random initial state",No tensor,0.084,"0.084 [0.073, 0.091]",< 0.001
+"Development, random initial state",Structure tensor,0.084,"0.005 [-0.001, 0.009]",0.158
+"Development, random initial state",Original M8,0.084,"0.033 [0.023, 0.040]",< 0.001
+"Development, random initial state",Full proposed,0.084,"0.037 [0.028, 0.044]",< 0.001
+"Development, Frobenius-matched",Structure tensor,0.089,"-0.001 [-0.006, 0.006]",0.903
+"Crab, development",Structure tensor,0.088,"0.014 [-0.015, 0.024]",0.375
+"Crab, test 1",Structure tensor,0.141,"0.025 [0.021, 0.038]",0.004
+"Crab, test 2",Structure tensor,0.065,"-0.024 [-0.046, -0.012]",0.004
+"Crab, test 3",Structure tensor,0.091,"-0.001 [-0.022, 0.015]",0.695
+"Crab, test 4",Structure tensor,0.068,"0.000 [-0.010, 0.016]",0.625
+"Crab, test 5",Structure tensor,0.103,"-0.002 [-0.022, 0.034]",0.846
+"Horsehead, test 1",Structure tensor,0.008,"-0.046 [-0.062, -0.032]",0.002
+"Horsehead, test 2",Structure tensor,0.026,"-0.042 [-0.056, -0.016]",0.010
+"Horsehead, test 3",Structure tensor,0.042,"-0.021 [-0.037, -0.006]",0.002
+"W5, test 1",Structure tensor,0.084,"0.024 [0.010, 0.034]",0.002
+"W5, test 2",Structure tensor,0.097,"0.011 [-0.004, 0.033]",0.105
+"W5, test 3",Structure tensor,0.103,"-0.016 [-0.027, 0.013]",0.275

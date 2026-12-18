@@ -1,0 +1,8 @@
+Structure block,"Mean index, structured classes","Mean index, spectrum-only classes",AUC (structured against spectrum-only)
+C only,0.141,0.015,0.874
+K only,0.303,0.111,0.706
+C + K,0.161,0.031,0.760
+G only,0.075,0.009,0.486
+Psi only,0.154,0.034,0.710
+C + K + G + Psi (CCI-Omega),0.099,0.012,0.699
+D x S (no surrogate reference),0.541,0.469,0.845

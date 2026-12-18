@@ -1,0 +1,5 @@
+results/nist/*.txt
+__pycache__
+.pytest_cache
+out
+*_raw.docx

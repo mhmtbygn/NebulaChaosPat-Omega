@@ -1,0 +1,168 @@
+{
+ "survey": "AllWISE W3 (12 micron) HiPS, CDS/P/allWISE/W3",
+ "service": "CDS hips2fits (TAN projection, 256 x 256 pixels, field of view 1 degree, ICRS)",
+ "credit": "AllWISE: NASA/IPAC Infrared Science Archive; HiPS and hips2fits: CDS, Strasbourg",
+ "provenance": "files retrieved by the author from the service and supplied to this study; the SHA-256 digests below were verified against the supplied manifest",
+ "fields": [
+  {
+   "name": "Orion",
+   "RA": 83.822,
+   "Dec": -5.391,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=83.822&dec=-5.391&format=fits",
+   "file": "data/allwise/Orion.fits",
+   "sha256": "5caa1802b40b91ddcc60ffc05fb05fbc520703810fcb8b63953dd02df42e9114",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 0.9839630126953125
+  },
+  {
+   "name": "Carina",
+   "RA": 161.0,
+   "Dec": -59.7,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=161.0&dec=-59.7&format=fits",
+   "file": "data/allwise/Carina.fits",
+   "sha256": "4731bcbe5ed10c14d4c903e877d490cc92c3e45d00778afbcd90413a0c1cb128",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 0.9917144775390625
+  },
+  {
+   "name": "Tarantula",
+   "RA": 84.68,
+   "Dec": -69.1,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=84.68&dec=-69.1&format=fits",
+   "file": "data/allwise/Tarantula.fits",
+   "sha256": "6a0a5ac2890776d859a3cb546892e99fe79b85b7785957fd735abc5da699b38e",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "CasA",
+   "RA": 350.85,
+   "Dec": 58.815,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=350.85&dec=58.815&format=fits",
+   "file": "data/allwise/CasA.fits",
+   "sha256": "578a3cd889eeddc208a6761f387ea9902aa9dd3cb1f63c678f0afadc55fcad3c",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "M16",
+   "RA": 274.7,
+   "Dec": -13.81,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=274.7&dec=-13.81&format=fits",
+   "file": "data/allwise/M16.fits",
+   "sha256": "db7d0552259b6459ce2e8f0521964cc99d9a5c80706b21e6a6d0b4ecc8f0c139",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "M8",
+   "RA": 270.92,
+   "Dec": -24.38,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=270.92&dec=-24.38&format=fits",
+   "file": "data/allwise/M8.fits",
+   "sha256": "c58048db9bfe19b3fa015a59c6a92eb59151859df32354c1d0e01e3beb361801",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 0.9959259033203125
+  },
+  {
+   "name": "M20",
+   "RA": 270.66,
+   "Dec": -23.03,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=270.66&dec=-23.03&format=fits",
+   "file": "data/allwise/M20.fits",
+   "sha256": "abf364757644545087e6cbe3e9109e0ed634b647234bb50444bfc52abcf70879",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "M17",
+   "RA": 275.2,
+   "Dec": -16.17,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=275.2&dec=-16.17&format=fits",
+   "file": "data/allwise/M17.fits",
+   "sha256": "95bdc2b2cf1ec88c64de979192ce1d8f9b45a89a13cd7299dc8394874e270859",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 0.9766693115234375
+  },
+  {
+   "name": "Rosette",
+   "RA": 97.98,
+   "Dec": 4.95,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=97.98&dec=4.95&format=fits",
+   "file": "data/allwise/Rosette.fits",
+   "sha256": "72d9a040eeeda7ce8512a1303d3d54b3651bc18ac3082bc4bad1c5c38ea437e8",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "M57",
+   "RA": 283.396,
+   "Dec": 33.03,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=283.396&dec=33.03&format=fits",
+   "file": "data/allwise/M57.fits",
+   "sha256": "bb9661a9120c8daf52a7445d49d4bf5eb2024ce6161c5457feff7937201478dc",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "Helix",
+   "RA": 337.41,
+   "Dec": -20.84,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=337.41&dec=-20.84&format=fits",
+   "file": "data/allwise/Helix.fits",
+   "sha256": "134d85030b1241a6884a618ab0c08736985f7808e2dca81a5d6ffb7955fcd062",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "NGC7000",
+   "RA": 314.0,
+   "Dec": 44.33,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=314.0&dec=44.33&format=fits",
+   "file": "data/allwise/NGC7000.fits",
+   "sha256": "fd0de9551e35cc0ee817019806fc33021feb4040237a94cbd03e8a418a611c9f",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "NGC1499",
+   "RA": 60.2,
+   "Dec": 36.4,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=60.2&dec=36.4&format=fits",
+   "file": "data/allwise/NGC1499.fits",
+   "sha256": "85f6570f3bb7d9d973bd76356eca2864adc0701bc714acf75dddd4641e0e1d10",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "M27",
+   "RA": 299.9,
+   "Dec": 22.72,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=299.9&dec=22.72&format=fits",
+   "file": "data/allwise/M27.fits",
+   "sha256": "bde5eea4887ff5ced724febc91d9c2266286f2fdfc7105601bc3ed21a36fdc5e",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 1.0
+  },
+  {
+   "name": "NGC2024",
+   "RA": 85.42,
+   "Dec": -1.9,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=85.42&dec=-1.9&format=fits",
+   "file": "data/allwise/NGC2024.fits",
+   "sha256": "0e5140f1dbaf0391b2428708fadd81409f3163e8070378ebc9bd3118d4373240",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 0.9956512451171875
+  },
+  {
+   "name": "RCW38",
+   "RA": 134.77,
+   "Dec": -47.51,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FallWISE%2FW3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=134.77&dec=-47.51&format=fits",
+   "file": "data/allwise/RCW38.fits",
+   "sha256": "70b4e2b9a0635ed42981af0718de62d51eaf7c4cf8db741c462b7f0772f3ec6c",
+   "credit": "IPAC/NASA - http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_6b.html",
+   "valid": 0.99688720703125
+  }
+ ]
+}

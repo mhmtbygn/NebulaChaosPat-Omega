@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "NebulaChaosPat-Omega: multiscale motif-driven Kuramoto-Sivashinsky dynamics"
+type: software
+authors:
+  - family-names: Baygin
+    given-names: Mehmet
+    affiliation: "Department of Computer Engineering, Erzurum Technical University, Erzurum, Türkiye"
+  - family-names: Dogan
+    given-names: Sengul
+    affiliation: "Department of Digital Forensics Engineering, Technology Faculty, Fırat University, Elazığ, Türkiye"
+  - family-names: Tuncer
+    given-names: Turker
+    affiliation: "Department of Digital Forensics Engineering, Technology Faculty, Fırat University, Elazığ, Türkiye"
+date-released: "2026-12-18"
+license: "TO-BE-CHOSEN-BY-AUTHORS"

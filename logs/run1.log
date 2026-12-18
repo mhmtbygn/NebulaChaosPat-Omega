@@ -1,0 +1,34 @@
+=== pitfall
+/home/claude/results/NebulaChaosPat_Omega/src/spectral_solver.py:158: RuntimeWarning: overflow encountered in multiply
+  out = self.to_hat(-0.5 * self.lam * (ux * ux + uy * uy))
+/home/claude/results/NebulaChaosPat_Omega/src/spectral_solver.py:158: RuntimeWarning: overflow encountered in add
+  out = self.to_hat(-0.5 * self.lam * (ux * ux + uy * uy))
+=== pitfall done in 75 s
+=== stabilisers
+Process ForkPoolWorker-1:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/claude/results/NebulaChaosPat_Omega/run_all_experiments.py", line 52, in <module>
+  File "/home/claude/results/NebulaChaosPat_Omega/run_all_experiments.py", line 34, in main
+    elif st == 'stabilisers': E.e2_stabilisers(ctx)
+                              ~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/results/NebulaChaosPat_Omega/src/experiments.py", line 202, in e2_stabilisers
+    lk = [spec(ctx, 'NITE + low-wavenumber damping (0.3 on |k| < 0.5)', s, tensor=ST) for s in seeds]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/NebulaChaosPat_Omega/src/experiments.py", line 104, in parallel
+    res = pool.map(_call, [(f, c, kw) for c in chunks], chunksize=1)
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 768, in get
+    self.wait(timeout)
+    ~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 765, in wait
+    self._event.wait(timeout)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/threading.py", line 660, in wait
+    signaled = self._cond.wait(timeout)
+  File "/usr/local/lib/python3.13/threading.py", line 359, in wait
+    waiter.acquire()
+    ~~~~~~~~~~~~~~^^
+KeyboardInterrupt

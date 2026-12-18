@@ -1,0 +1,11 @@
+Tensor,Smoothing of the tensor map (grid points),Correlation with the local alignment map,95th percentile of absolute r under circular shifts,Shift-test P
+Structure tensor,0,0.573,0.134,0.005
+Structure tensor,1,0.578,0.148,0.005
+Structure tensor,2,0.557,0.163,0.005
+Structure tensor,4,0.482,0.198,0.005
+Structure tensor,8,0.354,0.151,0.005
+Full proposed,0,0.624,0.158,0.005
+Full proposed,1,0.641,0.170,0.005
+Full proposed,2,0.639,0.176,0.005
+Full proposed,4,0.593,0.223,0.005
+Full proposed,8,0.476,0.282,0.005

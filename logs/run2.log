@@ -1,0 +1,24 @@
+=== stabilisers
+=== stabilisers done in 883 s
+=== development
+=== development done in 44 s
+=== tensors
+Traceback (most recent call last):
+  File "/home/claude/results/NebulaChaosPat_Omega/run_all_experiments.py", line 55, in <module>
+    main(sys.argv[1:] or ORDER)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/NebulaChaosPat_Omega/run_all_experiments.py", line 37, in main
+    elif st == 'tensors': E.e3_tensors(ctx, E.make_context(x, cfg['observation']['development_roi'], lab, scales=(1.0,)))
+                          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/NebulaChaosPat_Omega/src/experiments.py", line 236, in e3_tensors
+    fb = [spec(ctx, 'Full + dynamic feedback', s, ic=ic) for ic in ics for s in seeds]
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/NebulaChaosPat_Omega/src/experiments.py", line 48, in spec
+    tensor = ctx['T'][name] if name in ctx['T'] else seeded_tensor(ctx, name, seed)
+                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/NebulaChaosPat_Omega/src/experiments.py", line 42, in seeded_tensor
+    return {'Random tensor': lambda: mt.random_A(N, ctx['trace'], 500 + seed), 'Shuffled full': lambda: mt.shuffled_A(full, 900 + seed),
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            'Phase-randomised full': lambda: mt.phase_randomised_A(full, 1300 + seed, ctx['trace'])}[name]()
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'Full + dynamic feedback'

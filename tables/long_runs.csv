@@ -1,0 +1,11 @@
+Model,Seeds,"Largest exponent, t = 500-5000 (mean ± SD)",Smallest lower bound (exponent - 2 SE),Median energy,Largest E / median E,Windows classified chaotic (finite-time),Regimes observed,Energy-budget residual,Hermitian defect
+KS,3,0.193 ± 0.003,0.182,6.45,2.08,30/30,chaotic (finite-time),8.4e-04,0e+00
+Anisotropic KS (constant tensor),3,0.162 ± 0.002,0.153,5.29,2.25,30/30,chaotic (finite-time),6.4e-04,0e+00
+NITE (structure tensor),3,0.157 ± 0.002,0.149,5.72,2.47,30/30,chaotic (finite-time),1.1e-03,0e+00
+"NITE-Omega (M8, mu = 0.1)",3,0.097 ± 0.002,0.090,2.43,1.75,30/30,chaotic (finite-time),1.6e-04,0e+00
+Multiscale motif NITE,3,0.158 ± 0.001,0.152,5.37,2.03,30/30,chaotic (finite-time),6.2e-04,0e+00
+Graph-coupled motif NITE,3,0.158 ± 0.001,0.150,5.35,2.12,30/30,chaotic (finite-time),7.0e-04,0e+00
+Adaptive motif NITE,3,0.159 ± 0.004,0.149,5.39,1.98,30/30,chaotic (finite-time),1.3e-03,0e+00
+Full proposed NITE,3,0.156 ± 0.001,0.149,5.41,2.22,30/30,chaotic (finite-time),1.3e-03,0e+00
+NITE + cubic saturation (eta = 0.1),3,-0.003 ± 0.000,-0.004,0.52,1.01,0/30,"stationary, undetermined",2.3e-06,0e+00
+Dynamic feedback NITE (beta = 0.50),3,0.167 ± 0.002,0.158,5.64,1.90,30/30,chaotic (finite-time),5.8e-04,0e+00

@@ -1,0 +1,20 @@
+{
+ "KS": {
+  "last_finite_t": 348,
+  "first_nonfinite_t": 349,
+  "check_interval": 1.0,
+  "dt": 0.05
+ },
+ "NITE-ST": {
+  "last_finite_t": 421,
+  "first_nonfinite_t": 422,
+  "check_interval": 1.0,
+  "dt": 0.05
+ },
+ "NITE-ST mu=0.1": {
+  "last_finite_t": 843,
+  "first_nonfinite_t": 844,
+  "check_interval": 1.0,
+  "dt": 0.05
+ }
+}

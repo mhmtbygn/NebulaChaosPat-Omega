@@ -1,0 +1,12 @@
+=== aligned
+=== aligned done in 908 s
+=== local
+=== local done in 66 s
+=== shapley
+  shapley Crab Nebula  development: 6 players, 640 runs
+  shapley Crab Nebula  test 1: 7 players, 1024 runs
+  shapley Horsehead Ne test 1: 7 players, 1024 runs
+  shapley W5 star-form test 1: 7 players, 1024 runs
+=== shapley done in 2434 s
+=== resolution
+=== resolution done in 883 s

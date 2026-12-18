@@ -1,0 +1,12 @@
+Stream,Bits,Yield (bits per time unit per trajectory),Ones fraction,Lag-1 correlation,"Largest |correlation|, lags 1-16","Mutual information, lag 1 (bits)","Min-entropy, MCV","Min-entropy, Markov",Tests passed (of 6)
+Dense threshold,131072000,1024.00,0.5035,0.7170,0.7170,4.12e-01,0.989,0.225,0
+Spatially sparse,2048000,16.00,0.5022,0.0250,0.8288,4.53e-04,0.991,0.959,0
+Temporal decorrelation,11010048,86.02,0.5034,0.7161,0.7161,4.11e-01,0.989,0.225,0
+Correlation-length-based,172032,1.34,0.5019,0.0225,0.0428,3.64e-04,0.986,0.963,3
+Independent trajectories,172032,1.34,0.5019,0.0075,0.0116,4.08e-05,0.986,0.984,4
+Motif-region-based (flow pixels),18330,0.14,0.4493,-0.0014,0.0148,1.41e-06,0.836,0.862,1
+Local ordinal comparison,172032,1.34,0.5000,0.0563,0.2847,2.29e-03,0.991,0.922,2
+Return-order,169984,1.33,0.4934,0.0225,0.3326,3.65e-04,0.972,0.950,1
+Dense threshold + SHA-256 (2:1),4000000,—,0.5001,-0.0005,0.0010,1.78e-07,0.998,0.999,6
+SHA-256 of a counter (no entropy),4000000,—,0.4999,0.0007,0.0010,3.41e-07,0.998,0.999,6
+NumPy PCG64 reference,4000000,—,0.4999,0.0008,0.0011,4.98e-07,0.998,0.999,6

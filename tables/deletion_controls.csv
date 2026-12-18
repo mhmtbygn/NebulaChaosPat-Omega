@@ -1,0 +1,7 @@
+Family deleted,Pixels,"Change of Q_obs, median [95% CI]",Adjusted P against the full tensor,"area-matched control, change of Q_obs","Adjusted P, deletion against area control","energy-matched control, change of Q_obs","Adjusted P, deletion against energy control","orientation-matched control, change of Q_obs","Adjusted P, deletion against orientation control","coherence-matched control, change of Q_obs","Adjusted P, deletion against coherence control","connectivity-matched control, change of Q_obs","Adjusted P, deletion against connectivity control"
+filament,189,"-0.0108 [-0.0271, +0.0088]",0.192,-0.0150,1.000,-0.0065,1.000,-0.0177,1.000,+0.0035,0.639,-0.0100,1.000
+edge,584,"-0.0264 [-0.0375, -0.0142]",< 0.001,-0.0223,1.000,-0.0249,1.000,-0.0148,0.808,-0.0053,0.017,-0.0113,0.298
+branch,9,"-0.0176 [-0.0303, +0.0064]",0.165,-0.0152,1.000,+0.0011,0.166,-0.0054,1.000,-0.0080,0.639,-0.0054,1.000
+break,43,"-0.0072 [-0.0308, +0.0053]",0.192,-0.0076,1.000,-0.0014,0.539,-0.0111,1.000,-0.0077,0.420,-0.0062,1.000
+flow,898,"-0.0176 [-0.0252, -0.0073]",0.016,-0.0296,0.298,-0.0224,0.249,-0.0199,0.808,-0.0222,0.420,-0.0182,1.000
+return-order,952,"-0.0094 [-0.0311, +0.0021]",0.117,-0.0197,1.000,-0.0141,1.000,-0.0261,0.808,-0.0085,0.952,-0.0197,1.000

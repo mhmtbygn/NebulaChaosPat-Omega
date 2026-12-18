@@ -1,0 +1,392 @@
+{
+ "Raw dense threshold bits": {
+  "families": {
+   "Frequency": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "BlockFrequency": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "CumulativeSums": {
+    "sequences": 100,
+    "lines": 2,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "Runs": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "LongestRun": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "Rank": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "FFT": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "NonOverlappingTemplate": {
+    "sequences": 100,
+    "lines": 148,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "OverlappingTemplate": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "Universal": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "ApproximateEntropy": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "RandomExcursions": {
+    "sequences": 2,
+    "lines": 8,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 0.03517353946698481,
+    "required_proportion": 0.7789312908079457
+   },
+   "RandomExcursionsVariant": {
+    "sequences": 2,
+    "lines": 18,
+    "lines_passing": 18,
+    "worst_proportion": 1.0,
+    "min_PT": 0.035173539466984795,
+    "required_proportion": 0.7789312908079457
+   },
+   "Serial": {
+    "sequences": 100,
+    "lines": 2,
+    "lines_passing": 0,
+    "worst_proportion": 0.0,
+    "min_PT": 6.186801032394592e-188,
+    "required_proportion": 0.9601503768868014
+   },
+   "LinearComplexity": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.9914676066288135,
+    "required_proportion": 0.9601503768868014
+   }
+  },
+  "n_sequences": 100,
+  "n_bits": 1000000,
+  "lines_total": 188,
+  "lines_passing": 19,
+  "families_all_lines_passing": 2,
+  "families_applicable": 15
+ },
+ "SHA-256 of a counter (no entropy)": {
+  "families": {
+   "Frequency": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.23680981521773165,
+    "required_proportion": 0.9601503768868014
+   },
+   "BlockFrequency": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.98,
+    "min_PT": 0.41902116661019284,
+    "required_proportion": 0.9601503768868014
+   },
+   "CumulativeSums": {
+    "sequences": 100,
+    "lines": 2,
+    "lines_passing": 2,
+    "worst_proportion": 0.99,
+    "min_PT": 0.8165367975972474,
+    "required_proportion": 0.9601503768868014
+   },
+   "Runs": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.98,
+    "min_PT": 0.3504852123233613,
+    "required_proportion": 0.9601503768868014
+   },
+   "LongestRun": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 1.0,
+    "min_PT": 0.28966749038847894,
+    "required_proportion": 0.9601503768868014
+   },
+   "Rank": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 1.0,
+    "min_PT": 0.035173539466984795,
+    "required_proportion": 0.9601503768868014
+   },
+   "FFT": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.06282072061787972,
+    "required_proportion": 0.9601503768868014
+   },
+   "NonOverlappingTemplate": {
+    "sequences": 100,
+    "lines": 148,
+    "lines_passing": 144,
+    "worst_proportion": 0.95,
+    "min_PT": 0.005762432449899988,
+    "required_proportion": 0.9601503768868014
+   },
+   "OverlappingTemplate": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.97,
+    "min_PT": 0.6786857852960748,
+    "required_proportion": 0.9601503768868014
+   },
+   "Universal": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.98,
+    "min_PT": 0.5955485072842059,
+    "required_proportion": 0.9601503768868014
+   },
+   "ApproximateEntropy": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.98,
+    "min_PT": 0.9240759301265984,
+    "required_proportion": 0.9601503768868014
+   },
+   "RandomExcursions": {
+    "sequences": 61,
+    "lines": 8,
+    "lines_passing": 8,
+    "worst_proportion": 0.9672131147540983,
+    "min_PT": 0.1655959245368693,
+    "required_proportion": 0.9517814738941319
+   },
+   "RandomExcursionsVariant": {
+    "sequences": 61,
+    "lines": 18,
+    "lines_passing": 18,
+    "worst_proportion": 0.9672131147540983,
+    "min_PT": 0.06931696959035069,
+    "required_proportion": 0.9517814738941319
+   },
+   "Serial": {
+    "sequences": 100,
+    "lines": 2,
+    "lines_passing": 2,
+    "worst_proportion": 1.0,
+    "min_PT": 0.1916867408469657,
+    "required_proportion": 0.9601503768868014
+   },
+   "LinearComplexity": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.97,
+    "min_PT": 0.7791877161648364,
+    "required_proportion": 0.9601503768868014
+   }
+  },
+  "n_sequences": 100,
+  "n_bits": 1000000,
+  "lines_total": 188,
+  "lines_passing": 184,
+  "families_all_lines_passing": 14,
+  "families_applicable": 15
+ },
+ "NumPy PCG64 (implementation control)": {
+  "families": {
+   "Frequency": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.3190835021426139,
+    "required_proportion": 0.9601503768868014
+   },
+   "BlockFrequency": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 1.0,
+    "min_PT": 0.7981390623953614,
+    "required_proportion": 0.9601503768868014
+   },
+   "CumulativeSums": {
+    "sequences": 100,
+    "lines": 2,
+    "lines_passing": 2,
+    "worst_proportion": 0.98,
+    "min_PT": 0.11538658258886124,
+    "required_proportion": 0.9601503768868014
+   },
+   "Runs": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.98,
+    "min_PT": 0.9780720677116449,
+    "required_proportion": 0.9601503768868014
+   },
+   "LongestRun": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.98,
+    "min_PT": 0.28966749038847894,
+    "required_proportion": 0.9601503768868014
+   },
+   "Rank": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.30412581641191044,
+    "required_proportion": 0.9601503768868014
+   },
+   "FFT": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.16260626219029933,
+    "required_proportion": 0.9601503768868014
+   },
+   "NonOverlappingTemplate": {
+    "sequences": 100,
+    "lines": 148,
+    "lines_passing": 146,
+    "worst_proportion": 0.96,
+    "min_PT": 0.011791392630075925,
+    "required_proportion": 0.9601503768868014
+   },
+   "OverlappingTemplate": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.7791877161648362,
+    "required_proportion": 0.9601503768868014
+   },
+   "Universal": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.3345381516340064,
+    "required_proportion": 0.9601503768868014
+   },
+   "ApproximateEntropy": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 0.99,
+    "min_PT": 0.851382575356795,
+    "required_proportion": 0.9601503768868014
+   },
+   "RandomExcursions": {
+    "sequences": 54,
+    "lines": 8,
+    "lines_passing": 8,
+    "worst_proportion": 0.9814814814814815,
+    "min_PT": 0.21751754115541547,
+    "required_proportion": 0.9493798079768202
+   },
+   "RandomExcursionsVariant": {
+    "sequences": 54,
+    "lines": 18,
+    "lines_passing": 18,
+    "worst_proportion": 0.9814814814814815,
+    "min_PT": 0.04168869545983069,
+    "required_proportion": 0.9493798079768202
+   },
+   "Serial": {
+    "sequences": 100,
+    "lines": 2,
+    "lines_passing": 2,
+    "worst_proportion": 0.99,
+    "min_PT": 0.41902116661019323,
+    "required_proportion": 0.9601503768868014
+   },
+   "LinearComplexity": {
+    "sequences": 100,
+    "lines": 1,
+    "lines_passing": 1,
+    "worst_proportion": 1.0,
+    "min_PT": 0.971699157102865,
+    "required_proportion": 0.9601503768868014
+   }
+  },
+  "n_sequences": 100,
+  "n_bits": 1000000,
+  "lines_total": 188,
+  "lines_passing": 186,
+  "families_all_lines_passing": 14,
+  "families_applicable": 15
+ }
+}

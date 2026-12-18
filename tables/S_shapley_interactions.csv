@@ -1,0 +1,79 @@
+Region,Family 1,Family 2,Interaction index,Adjusted P,Joint removal: change of Q_obs,Sum of single removals
+"Crab, development",filament,edge,+0.0015,1.000,+0.0488,+0.0593
+"Crab, development",filament,corner,-0.0003,1.000,+0.0196,+0.0282
+"Crab, development",filament,branch,-0.0033,1.000,+0.0228,+0.0212
+"Crab, development",filament,flow,+0.0030,1.000,+0.0400,+0.0481
+"Crab, development",filament,return-order,-0.0005,1.000,+0.0119,+0.0124
+"Crab, development",edge,corner,+0.0044,1.000,+0.0380,+0.0601
+"Crab, development",edge,branch,+0.0024,1.000,+0.0347,+0.0532
+"Crab, development",edge,flow,+0.0057,1.000,+0.0564,+0.0801
+"Crab, development",edge,return-order,+0.0012,1.000,+0.0244,+0.0444
+"Crab, development",corner,branch,+0.0004,1.000,+0.0122,+0.0221
+"Crab, development",corner,flow,+0.0062,1.000,+0.0250,+0.0490
+"Crab, development",corner,return-order,+0.0002,1.000,+0.0067,+0.0133
+"Crab, development",branch,flow,-0.0003,1.000,+0.0391,+0.0421
+"Crab, development",branch,return-order,-0.0005,1.000,+0.0045,+0.0064
+"Crab, development",flow,return-order,+0.0028,1.000,+0.0111,+0.0333
+"Crab, test 1",filament,edge,-0.0022,1.000,+0.0758,+0.0717
+"Crab, test 1",filament,corner,+0.0096,0.328,+0.0220,+0.0312
+"Crab, test 1",filament,loop,-0.0020,1.000,+0.0255,+0.0123
+"Crab, test 1",filament,branch,-0.0003,1.000,+0.0244,+0.0260
+"Crab, test 1",filament,flow,+0.0035,1.000,+0.0444,+0.0390
+"Crab, test 1",filament,return-order,-0.0019,1.000,+0.0115,-0.0100
+"Crab, test 1",edge,corner,+0.0038,1.000,+0.0635,+0.0705
+"Crab, test 1",edge,loop,-0.0049,1.000,+0.0619,+0.0516
+"Crab, test 1",edge,branch,-0.0003,1.000,+0.0508,+0.0653
+"Crab, test 1",edge,flow,-0.0009,1.000,+0.0863,+0.0784
+"Crab, test 1",edge,return-order,+0.0024,1.000,+0.0383,+0.0293
+"Crab, test 1",corner,loop,-0.0030,1.000,+0.0168,+0.0111
+"Crab, test 1",corner,branch,+0.0034,1.000,+0.0133,+0.0249
+"Crab, test 1",corner,flow,+0.0052,1.000,+0.0311,+0.0379
+"Crab, test 1",corner,return-order,-0.0004,1.000,+0.0020,-0.0112
+"Crab, test 1",loop,branch,+0.0025,1.000,+0.0119,+0.0060
+"Crab, test 1",loop,flow,-0.0005,1.000,+0.0182,+0.0190
+"Crab, test 1",loop,return-order,-0.0023,1.000,-0.0105,-0.0301
+"Crab, test 1",branch,flow,+0.0020,1.000,+0.0206,+0.0327
+"Crab, test 1",branch,return-order,-0.0027,1.000,-0.0096,-0.0164
+"Crab, test 1",flow,return-order,+0.0011,1.000,+0.0075,-0.0033
+"Horsehead, test 1",filament,edge,-0.0005,1.000,+0.0049,+0.0166
+"Horsehead, test 1",filament,corner,-0.0034,1.000,+0.0083,-0.0002
+"Horsehead, test 1",filament,loop,+0.0015,1.000,+0.0002,+0.0084
+"Horsehead, test 1",filament,branch,+0.0003,1.000,-0.0033,+0.0018
+"Horsehead, test 1",filament,flow,-0.0013,1.000,-0.0005,+0.0075
+"Horsehead, test 1",filament,return-order,-0.0029,1.000,-0.0152,-0.0135
+"Horsehead, test 1",edge,corner,-0.0051,1.000,+0.0163,+0.0050
+"Horsehead, test 1",edge,loop,+0.0027,1.000,+0.0144,+0.0136
+"Horsehead, test 1",edge,branch,-0.0013,1.000,+0.0109,+0.0070
+"Horsehead, test 1",edge,flow,-0.0018,1.000,+0.0117,+0.0127
+"Horsehead, test 1",edge,return-order,-0.0015,1.000,-0.0097,-0.0083
+"Horsehead, test 1",corner,loop,-0.0014,1.000,-0.0032,-0.0032
+"Horsehead, test 1",corner,branch,-0.0035,1.000,-0.0007,-0.0098
+"Horsehead, test 1",corner,flow,-0.0016,1.000,+0.0039,-0.0041
+"Horsehead, test 1",corner,return-order,-0.0051,1.000,-0.0115,-0.0251
+"Horsehead, test 1",loop,branch,-0.0017,1.000,+0.0011,-0.0011
+"Horsehead, test 1",loop,flow,+0.0004,1.000,+0.0043,+0.0046
+"Horsehead, test 1",loop,return-order,-0.0025,1.000,-0.0125,-0.0164
+"Horsehead, test 1",branch,flow,+0.0000,1.000,-0.0036,-0.0021
+"Horsehead, test 1",branch,return-order,-0.0008,1.000,-0.0169,-0.0230
+"Horsehead, test 1",flow,return-order,-0.0028,1.000,-0.0116,-0.0173
+"W5, test 1",filament,edge,+0.0023,1.000,+0.0430,+0.0497
+"W5, test 1",filament,corner,+0.0037,1.000,+0.0102,+0.0188
+"W5, test 1",filament,loop,+0.0054,1.000,+0.0061,+0.0126
+"W5, test 1",filament,branch,-0.0050,1.000,+0.0187,+0.0034
+"W5, test 1",filament,flow,+0.0014,1.000,+0.0233,+0.0226
+"W5, test 1",filament,return-order,+0.0030,1.000,+0.0038,-0.0022
+"W5, test 1",edge,corner,+0.0026,1.000,+0.0239,+0.0373
+"W5, test 1",edge,loop,-0.0029,1.000,+0.0430,+0.0311
+"W5, test 1",edge,branch,-0.0004,1.000,+0.0329,+0.0219
+"W5, test 1",edge,flow,+0.0012,1.000,+0.0346,+0.0411
+"W5, test 1",edge,return-order,+0.0021,1.000,+0.0187,+0.0163
+"W5, test 1",corner,loop,-0.0002,1.000,-0.0017,+0.0002
+"W5, test 1",corner,branch,-0.0018,1.000,+0.0015,-0.0090
+"W5, test 1",corner,flow,+0.0031,1.000,+0.0011,+0.0102
+"W5, test 1",corner,return-order,+0.0012,1.000,-0.0175,-0.0146
+"W5, test 1",loop,branch,-0.0038,0.820,+0.0009,-0.0152
+"W5, test 1",loop,flow,+0.0011,1.000,+0.0014,+0.0040
+"W5, test 1",loop,return-order,-0.0025,1.000,-0.0089,-0.0208
+"W5, test 1",branch,flow,-0.0011,1.000,+0.0037,-0.0052
+"W5, test 1",branch,return-order,-0.0026,1.000,-0.0160,-0.0300
+"W5, test 1",flow,return-order,-0.0012,1.000,-0.0045,-0.0108

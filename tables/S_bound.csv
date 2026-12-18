@@ -1,0 +1,11 @@
+η,Above the threshold λ²/(64b),Bound of Proposition 5,Initial amplitude,Initial energy,"Largest energy, t = 100–400",Within the bound
+0.01,no,—,0.1,0.00,2.837,—
+0.01,no,—,5,5.78,2.872,—
+0.03,yes,53.79,0.1,0.00,1.382,yes
+0.03,yes,53.79,5,5.78,1.380,yes
+0.0625,yes,8.00,0.1,0.00,0.794,yes
+0.0625,yes,8.00,5,5.78,0.795,yes
+0.1,yes,3.42,0.1,0.00,0.525,yes
+0.1,yes,3.42,5,5.78,0.523,yes
+0.3,yes,0.70,0.1,0.00,0.219,yes
+0.3,yes,0.70,5,5.78,0.216,yes

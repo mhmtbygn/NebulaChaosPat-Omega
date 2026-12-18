@@ -1,0 +1,431 @@
+{
+ "summary": {
+  "all_mandatory_run": false,
+  "all_mandatory_pass": false,
+  "failed": [
+   "V11"
+  ],
+  "not_run": [
+   "V13",
+   "V14b"
+  ],
+  "seconds": 104.58082461357117
+ },
+ "tests": [
+  {
+   "id": "V01",
+   "name": "Fourier differentiation (both axes, Laplacian, band edge)",
+   "metrics": {
+    "max_error": 2.0448270590671848e-13
+   },
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "id": "V02",
+   "name": "Hermitian symmetry at the initial state, the ETDRK4 stages and every step (2000 steps)",
+   "metrics": {
+    "initial": 0.0,
+    "worst": 0.0,
+    "nyquist_max": 0.0,
+    "out_of_band_max": 0.0
+   },
+   "tolerance": 1e-14,
+   "pass": true
+  },
+  {
+   "id": "V03",
+   "name": "Parseval identity and physical against Fourier energy",
+   "metrics": {
+    "parseval_defect": 1.1277523772937233e-16,
+    "energy_rel_diff": 0.0
+   },
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "id": "V04",
+   "name": "Mean conservation (ETDRK4, T = 200; IMEX-CNAB2, T = 20)",
+   "metrics": {
+    "etdrk4_max_mean": 2.0816681711721685e-17,
+    "cnab2_mean": 3.2959746043559335e-17,
+    "cnab2_max_imag_rel": 1.3794398943150167e-15
+   },
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "id": "V05",
+   "name": "Energy balance: budget terms against <u u_t> and against dE/dt",
+   "metrics": {
+    "identity_rel": 9.607933698983177e-17,
+    "time_derivative_rel": 4.125646730343376e-14,
+    "terms": {
+     "production": 0.025022823226494545,
+     "hyperdissipation": -0.01089755009161033,
+     "nonlinear": 0.00041160309759039835,
+     "tensor": -0.0018086652247478,
+     "damping": -0.0064261492846185465,
+     "cubic": -0.0005709965099306658
+    }
+   },
+   "tolerance": [
+    1e-12,
+    1e-06
+   ],
+   "pass": true
+  },
+  {
+   "id": "V06",
+   "name": "Anisotropic diffusion: mode decay and Gaussian covariance Sigma0 + 2 gamma A t",
+   "metrics": {
+    "mode_rel_error": 1.7515673603523627e-14,
+    "covariance_rel_error": 1.7786819927219149e-10
+   },
+   "tolerance": [
+    1e-08,
+    1e-06
+   ],
+   "pass": true
+  },
+  {
+   "id": "V07",
+   "name": "Constant-tensor dispersion relation at four modes",
+   "metrics": {
+    "max_abs_error": 5.484057652438423e-12,
+    "modes": [
+     [
+      3,
+      0,
+      0.039839783192874345,
+      0.03983978319288395
+     ],
+     [
+      0,
+      4,
+      0.04381847195630015,
+      0.0438184719562919
+     ],
+     [
+      2,
+      3,
+      0.013134927099135829,
+      0.013134927099144881
+     ],
+     [
+      5,
+      -4,
+      -1.1971388445034932,
+      -1.1971388445089772
+     ]
+    ]
+   },
+   "tolerance": 1e-06,
+   "pass": true
+  },
+  {
+   "id": "V08",
+   "name": "Variable-tensor spectral bound, operator symmetry and dissipativity of the tensor term",
+   "metrics": {
+    "ST": {
+     "lambda_max": 0.229425176368273,
+     "lower": 0.07812754354305279,
+     "upper": 0.24997785246983956,
+     "a_min": 8.272062464814711e-05,
+     "a_max": 0.87652731297349,
+     "symmetry_defect": 3.8817865875782227e-16,
+     "tensor_quadratic_form": -3.4402957992498564,
+     "n_modes": 1848,
+     "n_unstable": 68,
+     "orthonormality_defect": 2.5396351688300456e-15
+    },
+    "M8": {
+     "lambda_max": 0.22060830107781146,
+     "lower": 0.13588265192163604,
+     "upper": 0.249921518895816,
+     "a_min": 0.00030751951789581566,
+     "a_max": 0.5240262503519046,
+     "symmetry_defect": 3.3459524368204646e-16,
+     "tensor_quadratic_form": -3.2765795345150224,
+     "n_modes": 1848,
+     "n_unstable": 68,
+     "orthonormality_defect": 2.5396351688300456e-15
+    },
+    "MS": {
+     "lambda_max": 0.21878773421382836,
+     "lower": 0.1302754770129977,
+     "upper": 0.24929456876003547,
+     "a_min": 0.002809361431673485,
+     "a_max": 0.5551291348117521,
+     "symmetry_defect": 4.481586213756977e-16,
+     "tensor_quadratic_form": -3.0724693193364496,
+     "n_modes": 1848,
+     "n_unstable": 68,
+     "orthonormality_defect": 2.5396351688300456e-15
+    },
+    "GR": {
+     "lambda_max": 0.21337308465534408,
+     "lower": 0.14751216962149727,
+     "upper": 0.24016437373858182,
+     "a_min": 0.039243366756830406,
+     "a_max": 0.46369644562668455,
+     "symmetry_defect": 3.645819418097875e-16,
+     "tensor_quadratic_form": -3.105096972143365,
+     "n_modes": 1848,
+     "n_unstable": 68,
+     "orthonormality_defect": 2.5396351688300456e-15
+    },
+    "AD": {
+     "lambda_max": 0.2198848102356749,
+     "lower": 0.10326019638378325,
+     "upper": 0.24918672343227266,
+     "a_min": 0.0032397177643443964,
+     "a_max": 0.7135532244042245,
+     "symmetry_defect": 3.9133617661318216e-16,
+     "tensor_quadratic_form": -3.1247440106473015,
+     "n_modes": 1848,
+     "n_unstable": 68,
+     "orthonormality_defect": 2.5396351688300456e-15
+    },
+    "FULL": {
+     "lambda_max": 0.21499660630212566,
+     "lower": 0.12176008698244123,
+     "upper": 0.2420137644562727,
+     "a_min": 0.031863380776430396,
+     "a_max": 0.6042122649563006,
+     "symmetry_defect": 3.1248438079394295e-16,
+     "tensor_quadratic_form": -3.1451814393738484,
+     "n_modes": 1848,
+     "n_unstable": 68,
+     "orthonormality_defect": 2.5396351688300456e-15
+    }
+   },
+   "tolerance": [
+    1e-10,
+    1e-10
+   ],
+   "pass": true
+  },
+  {
+   "id": "V09",
+   "name": "Manufactured solution of the full equation (variable tensor, damping, cubic term)",
+   "metrics": {
+    "rel_L2_error": 5.591014151834857e-13
+   },
+   "tolerance": 1e-06,
+   "pass": true
+  },
+  {
+   "id": "V10",
+   "name": "Grid convergence (N = 12, 16, 24, 32; spectral decay)",
+   "metrics": {
+    "errors": {
+     "12": 0.002589818486542472,
+     "16": 2.124702128201112e-05,
+     "24": 9.366057767816014e-08,
+     "32": 1.1712756792911202e-11
+    }
+   },
+   "tolerance": 1e-06,
+   "pass": true
+  },
+  {
+   "id": "V11",
+   "name": "Time-step convergence: observed order of ETDRK4 and IMEX-CNAB2",
+   "metrics": {
+    "etdrk4_errors": {
+     "0.08": 0.010688163067998205,
+     "0.04": 1.4356304979966077e-10,
+     "0.02": 8.957999236524153e-12,
+     "0.01": 5.591014151834857e-13
+    },
+    "etdrk4_order": 10.646470303677551,
+    "cnab2_errors": {
+     "0.02": 1.9293394495427874e-05,
+     "0.01": 4.818593558856353e-06,
+     "0.005": 1.204051158527549e-06,
+     "0.0025": 3.0093796735938086e-07
+    },
+    "cnab2_order": 2.0008206578306704
+   },
+   "tolerance": [
+    [
+     3.7,
+     4.5
+    ],
+    [
+     1.8,
+     2.3
+    ]
+   ],
+   "pass": false
+  },
+  {
+   "id": "V12",
+   "name": "Rotational consistency: transposition, reflection and 90-degree rotation of field and tensor (T = 20)",
+   "metrics": {
+    "transpose": 9.361240795408985e-16,
+    "reflection": 6.808175123933808e-16,
+    "rotation_90": 7.020930596556739e-16
+   },
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "id": "V14a",
+   "name": "Independent solver agreement, trajectories (T = 10): ETDRK4, IMEX-CNAB2 and the FFT-free DOP853 reference",
+   "metrics": {
+    "KS": {
+     "etdrk4_vs_reference": 2.0757253109809913e-10,
+     "cnab2_vs_reference": 9.57920422075399e-07,
+     "reference_rhs_evaluations": 1802,
+     "cnab2_max_imag_rel": 4.2661828861292677e-16
+    },
+    "full": {
+     "etdrk4_vs_reference": 3.3424370813191574e-12,
+     "cnab2_vs_reference": 4.244562758665584e-08,
+     "reference_rhs_evaluations": 1226,
+     "cnab2_max_imag_rel": 4.386732779532151e-16
+    }
+   },
+   "tolerance": [
+    1e-06,
+    0.001
+   ],
+   "pass": true
+  },
+  {
+   "id": "V15",
+   "name": "Nonlinear aliasing: quadratic term (2/3 rule) and cubic term (3N/2 padding) against a 4N grid",
+   "metrics": {
+    "quadratic_rel_error": 6.365414129432533e-16,
+    "cubic_padded_rel_error": 8.73862195268549e-16,
+    "cubic_unpadded_rel_error_negative_control": 0.22605309017769512
+   },
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "id": "V16",
+   "name": "ETDRK4 coefficients: real, accurate against 40-digit evaluation, bounded propagator",
+   "metrics": {
+    "max_rel_error": 4.48652022005294e-13,
+    "all_real": true,
+    "max_exp_L_dt": 1.0053252861606272,
+    "expected_max": 1.0053252861606272
+   },
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "id": "V17",
+   "name": "Unprotected half-spectrum integration: anti-Hermitian ghost grows at the linear rate and triggers a spurious collapse flag",
+   "metrics": {
+    "KS": {
+     "largest_linear_rate_kx0": 0.23634601321651288,
+     "fitted_ghost_rate": 0.23634601321651347,
+     "spurious_collapse_flag": {
+      "t": 210,
+      "highk_unweighted_fourier": 5.287157703731039e-10,
+      "highk_physical": 0.0001584477184354328,
+      "energy_physical": 7.236292065688623
+     },
+     "last_finite_t": 340
+    },
+    "NITE-ST": {
+     "largest_linear_rate_kx0": 0.19627827747035978,
+     "fitted_ghost_rate": 0.19627827747035775,
+     "spurious_collapse_flag": {
+      "t": 250,
+      "highk_unweighted_fourier": 1.0212940039622451e-09,
+      "highk_physical": 5.8719344269784045e-05,
+      "energy_physical": 5.687511557651711
+     },
+     "last_finite_t": 420
+    },
+    "NITE-ST mu=0.1": {
+     "largest_linear_rate_kx0": 0.09627827747035977,
+     "fitted_ghost_rate": 0.09627827747035898,
+     "spurious_collapse_flag": {
+      "t": 480,
+      "highk_unweighted_fourier": 5.789705758231535e-09,
+      "highk_physical": 2.3442445571195856e-05,
+      "energy_physical": 3.1700452246867554
+     },
+     "last_finite_t": 840
+    }
+   },
+   "tolerance": 0.02,
+   "pass": true
+  },
+  {
+   "id": "V19",
+   "name": "Largest exponent: tangent map against finite differences",
+   "metrics": {
+    "tangent": [
+     -0.02429388654630086,
+     -0.02816658484569593
+    ],
+    "finite_difference": [
+     -0.024293886815028767,
+     -0.028166584963550102
+    ],
+    "max_abs_diff": 2.6872790798160295e-10
+   },
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "id": "V20",
+   "name": "Positive semidefinite tensors, trace matching, non-negative mass-conserving graph kernel, dynamic tensor",
+   "metrics": {
+    "ST": {
+     "min_eigenvalue": 8.272062464814711e-05,
+     "mean_trace": 0.349371443975267
+    },
+    "M8": {
+     "min_eigenvalue": 0.00030751951789581566,
+     "mean_trace": 0.349371443975267
+    },
+    "MS": {
+     "min_eigenvalue": 0.002809361431673485,
+     "mean_trace": 0.349371443975267
+    },
+    "GR": {
+     "min_eigenvalue": 0.039243366756830406,
+     "mean_trace": 0.34937144397526687
+    },
+    "AD": {
+     "min_eigenvalue": 0.0032397177643443964,
+     "mean_trace": 0.3493714439752669
+    },
+    "FULL": {
+     "min_eigenvalue": 0.031863380776430396,
+     "mean_trace": 0.349371443975267
+    },
+    "random": {
+     "min_eigenvalue": 0.0356436509212846,
+     "mean_trace": 0.34937144397526687
+    },
+    "shuffled": {
+     "min_eigenvalue": 0.031863380776430396,
+     "mean_trace": 0.349371443975267
+    },
+    "phase-randomised": {
+     "min_eigenvalue": -5.551115123125783e-17,
+     "mean_trace": 0.349371443975267
+    },
+    "heat_kernel": {
+     "min_entry": 0.0,
+     "max_column_sum_error": 4.440892098500626e-16
+    },
+    "dynamic": {
+     "min_eigenvalue": 0.02504434577350456,
+     "max_trace": 0.3492395277451089
+    }
+   },
+   "tolerance": 1e-12,
+   "pass": true
+  }
+ ]
+}

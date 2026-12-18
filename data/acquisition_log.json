@@ -1,0 +1,133 @@
+[
+ {
+  "source": "MAST (STScI)",
+  "url": "https://mast.stsci.edu/api/v0/invoke",
+  "time_utc": "2026-12-16T17:57:57Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "STScI archive (HLA/DSS)",
+  "url": "https://archive.stsci.edu/cgi-bin/dss_form",
+  "time_utc": "2026-12-16T17:57:58Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "Chandra OpenFITS",
+  "url": "https://chandra.harvard.edu/photo/openFITS/xray_data.html",
+  "time_utc": "2026-12-16T17:57:58Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "ESA Hubble",
+  "url": "https://esahubble.org/projects/fits_liberator/datasets_archives/",
+  "time_utc": "2026-12-16T17:57:58Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "ESA Webb",
+  "url": "https://esawebb.org/images/",
+  "time_utc": "2026-12-16T17:57:59Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "NASA SkyView",
+  "url": "https://skyview.gsfc.nasa.gov/current/cgi/titlepage.pl",
+  "time_utc": "2026-12-16T17:57:59Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "NASA FITS samples",
+  "url": "https://fits.gsfc.nasa.gov/fits_samples.html",
+  "time_utc": "2026-12-16T17:57:59Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "IRSA (NASA/IPAC)",
+  "url": "https://irsa.ipac.caltech.edu/",
+  "time_utc": "2026-12-16T17:57:59Z",
+  "status": "refused",
+  "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+ },
+ {
+  "source": "astropy-data mirror (GitHub)",
+  "url": "https://raw.githubusercontent.com/astropy/astropy-data/gh-pages/README.md",
+  "time_utc": "2026-12-16T17:58:00Z",
+  "status": "ok",
+  "http": 200,
+  "bytes": 418
+ },
+ {
+  "source": "horsehead_dss2_red.fits",
+  "url": "https://raw.githubusercontent.com/astropy/astropy-data/gh-pages/tutorials/FITS-images/HorseHead.fits",
+  "time_utc": "2026-12-16T17:58:42Z",
+  "status": "ok",
+  "bytes": 1650240,
+  "sha256": "c4bcc0bccbadf1488e4e361c0d8f04255dc344ff401fd4827139b3354eafe863",
+  "header": {
+   "TELESCOP": "UK Schmidt - Doubl",
+   "INSTRUME": "Photographic Plate",
+   "OBJECT": "data",
+   "SURVEY": "SERC-ER",
+   "ORIGIN": "STScI/MAST",
+   "DATE-OBS": "1990-12-22T13:49:00",
+   "FILTER": "OG590",
+   "BANDPASS": "36",
+   "CTYPE1": "RA---TAN",
+   "NAXIS1": "891",
+   "NAXIS2": "893",
+   "PLTSCALE": "67.2",
+   "EMULSION": "IIIaF"
+  },
+  "shape": [
+   893,
+   891
+  ],
+  "finite_share": 1.0,
+  "min_max": [
+   3759.0,
+   22918.0
+  ]
+ },
+ {
+  "source": "w5_wise_12um.fits",
+  "url": "https://raw.githubusercontent.com/glue-viz/glue-example-data/master/Astronomy/W5/w5.fits",
+  "time_utc": "2026-12-16T17:58:43Z",
+  "status": "ok",
+  "bytes": 4011840,
+  "sha256": "f7d40cddc72d9eb41e25283e6152cbf55be70212336f033dfed9478047074e49",
+  "header": {
+   "SURVEY": "WISE 12 micron allsky release",
+   "CTYPE1": "RA---TAN",
+   "CDELT1": "-0.003",
+   "NAXIS1": "1000",
+   "NAXIS2": "1000"
+  },
+  "shape": [
+   1000,
+   1000
+  ],
+  "finite_share": 1.0,
+  "min_max": [
+   436.4542541503906,
+   7402.2197265625
+  ]
+ },
+ {
+  "target": "AllWISE W3 (12 micron) cutouts of 16 fields (Orion, Carina, Tarantula, Cas A, M16, M8, M20, M17, Rosette, M57, Helix, NGC 7000, NGC 1499, M27, NGC 2024, RCW 38)",
+  "service": "CDS hips2fits, HiPS CDS/P/allWISE/W3",
+  "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS/P/allWISE/W3&width=256&height=256&fov=1&projection=TAN&coordsys=icrs&ra=83.822&dec=-5.391&format=fits",
+  "time_utc": "2026-12-16T23:03Z",
+  "outcome": "refused by the network of the computing environment (HTTP 403 on CONNECT to alasky.cds.unistra.fr); one attempt, no substitute data used"
+ },
+ {
+  "target": "AllWISE W3 cutouts of 16 fields",
+  "outcome": "obtained: the 16 FITS files were supplied by the author (data/allwise/, digests in data/allwise/fields.json); the direct request from the computing environment had been refused"
+ }
+]

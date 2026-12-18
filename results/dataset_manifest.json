@@ -1,0 +1,247 @@
+{
+ "observations": {
+  "Crab Nebula (JWST NIRCam + MIRI composite)": {
+   "file": "observation_crab.npz",
+   "n_test": 5,
+   "instrument": "JWST NIRCam + MIRI",
+   "product": "public release colour composite, Rec. 709 luma, 8x area-averaged (uncalibrated)",
+   "access": "https://webbtelescope.org/contents/media/images/2023/137/01HBBMDH0RM3XZ1HQ66DYCZ91H",
+   "licence": "NASA/ESA/CSA/STScI public release image; credit NASA, ESA, CSA, STScI, T. Temim (Princeton University)",
+   "sha256": "8ddc499b77fa5e7a046bf8bb7de62ead8e24e900eed5c30f47a01957bb9d2109",
+   "working_shape": [
+    1143,
+    1313
+   ],
+   "signal_threshold": 0.11383768929429351,
+   "test_regions": [
+    [
+     832,
+     448
+    ],
+    [
+     192,
+     448
+    ],
+    [
+     576,
+     448
+    ],
+    [
+     64,
+     832
+    ],
+    [
+     320,
+     576
+    ]
+   ],
+   "region_size": 128,
+   "preprocessing": "percentile clipping (0.5, 99.5) to [0, 1]; 128 x 128 regions on the tile grid; area-averaged to 64 x 64 for the tensor"
+  },
+  "Horsehead Nebula (DSS2 red)": {
+   "file": "horsehead_dss2_red.fits",
+   "n_test": 3,
+   "instrument": "UK Schmidt Telescope, IIIaF plate + OG590 (SERC-ER survey), digitised by STScI",
+   "product": "FITS, photographic density with plate solution (not flux-calibrated)",
+   "access": "https://raw.githubusercontent.com/astropy/astropy-data/gh-pages/tutorials/FITS-images/HorseHead.fits",
+   "licence": "Digitized Sky Survey, STScI/AURA and AAO/ROE; free for scientific use with acknowledgement",
+   "sha256": "c4bcc0bccbadf1488e4e361c0d8f04255dc344ff401fd4827139b3354eafe863",
+   "header": {
+    "TELESCOP": "UK Schmidt - Doubl",
+    "INSTRUME": "Photographic Plate",
+    "OBJECT": "data",
+    "DATE-OBS": "1990-12-22T13:49:00",
+    "FILTER": "OG590",
+    "SURVEY": "SERC-ER"
+   },
+   "kind": "FITS",
+   "native_shape": [
+    893,
+    891
+   ],
+   "working_shape": [
+    893,
+    891
+   ],
+   "downsample": 1,
+   "signal_threshold": 0.1939184087363494,
+   "test_regions": [
+    [
+     64,
+     320
+    ],
+    [
+     64,
+     448
+    ],
+    [
+     192,
+     448
+    ]
+   ],
+   "region_size": 128,
+   "preprocessing": "percentile clipping (0.5, 99.5) to [0, 1]; 128 x 128 regions on the tile grid; area-averaged to 64 x 64 for the tensor"
+  },
+  "W5 star-forming region (WISE 12 micron)": {
+   "file": "w5_wise_12um.fits",
+   "n_test": 3,
+   "instrument": "WISE W3 (12 micron), all-sky release",
+   "product": "FITS atlas image cut-out, 0.003 deg per pixel, survey units (DN)",
+   "access": "https://raw.githubusercontent.com/glue-viz/glue-example-data/master/Astronomy/W5/w5.fits",
+   "licence": "NASA/IPAC WISE data, public domain",
+   "sha256": "f7d40cddc72d9eb41e25283e6152cbf55be70212336f033dfed9478047074e49",
+   "header": {
+    "SURVEY": "WISE 12 micron allsky release"
+   },
+   "kind": "FITS",
+   "native_shape": [
+    1000,
+    1000
+   ],
+   "working_shape": [
+    1000,
+    1000
+   ],
+   "downsample": 1,
+   "signal_threshold": 0.04187223330785857,
+   "test_regions": [
+    [
+     576,
+     320
+    ],
+    [
+     576,
+     576
+    ],
+    [
+     448,
+     64
+    ]
+   ],
+   "region_size": 128,
+   "preprocessing": "percentile clipping (0.5, 99.5) to [0, 1]; 128 x 128 regions on the tile grid; area-averaged to 64 x 64 for the tensor"
+  }
+ },
+ "acquisition_log": [
+  {
+   "source": "MAST (STScI)",
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "time_utc": "2026-12-16T17:57:57Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "STScI archive (HLA/DSS)",
+   "url": "https://archive.stsci.edu/cgi-bin/dss_form",
+   "time_utc": "2026-12-16T17:57:58Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "Chandra OpenFITS",
+   "url": "https://chandra.harvard.edu/photo/openFITS/xray_data.html",
+   "time_utc": "2026-12-16T17:57:58Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "ESA Hubble",
+   "url": "https://esahubble.org/projects/fits_liberator/datasets_archives/",
+   "time_utc": "2026-12-16T17:57:58Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "ESA Webb",
+   "url": "https://esawebb.org/images/",
+   "time_utc": "2026-12-16T17:57:59Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "NASA SkyView",
+   "url": "https://skyview.gsfc.nasa.gov/current/cgi/titlepage.pl",
+   "time_utc": "2026-12-16T17:57:59Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "NASA FITS samples",
+   "url": "https://fits.gsfc.nasa.gov/fits_samples.html",
+   "time_utc": "2026-12-16T17:57:59Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "IRSA (NASA/IPAC)",
+   "url": "https://irsa.ipac.caltech.edu/",
+   "time_utc": "2026-12-16T17:57:59Z",
+   "status": "refused",
+   "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))"
+  },
+  {
+   "source": "astropy-data mirror (GitHub)",
+   "url": "https://raw.githubusercontent.com/astropy/astropy-data/gh-pages/README.md",
+   "time_utc": "2026-12-16T17:58:00Z",
+   "status": "ok",
+   "http": 200,
+   "bytes": 418
+  },
+  {
+   "source": "horsehead_dss2_red.fits",
+   "url": "https://raw.githubusercontent.com/astropy/astropy-data/gh-pages/tutorials/FITS-images/HorseHead.fits",
+   "time_utc": "2026-12-16T17:58:42Z",
+   "status": "ok",
+   "bytes": 1650240,
+   "sha256": "c4bcc0bccbadf1488e4e361c0d8f04255dc344ff401fd4827139b3354eafe863",
+   "header": {
+    "TELESCOP": "UK Schmidt - Doubl",
+    "INSTRUME": "Photographic Plate",
+    "OBJECT": "data",
+    "SURVEY": "SERC-ER",
+    "ORIGIN": "STScI/MAST",
+    "DATE-OBS": "1990-12-22T13:49:00",
+    "FILTER": "OG590",
+    "BANDPASS": "36",
+    "CTYPE1": "RA---TAN",
+    "NAXIS1": "891",
+    "NAXIS2": "893",
+    "PLTSCALE": "67.2",
+    "EMULSION": "IIIaF"
+   },
+   "shape": [
+    893,
+    891
+   ],
+   "finite_share": 1.0,
+   "min_max": [
+    3759.0,
+    22918.0
+   ]
+  },
+  {
+   "source": "w5_wise_12um.fits",
+   "url": "https://raw.githubusercontent.com/glue-viz/glue-example-data/master/Astronomy/W5/w5.fits",
+   "time_utc": "2026-12-16T17:58:43Z",
+   "status": "ok",
+   "bytes": 4011840,
+   "sha256": "f7d40cddc72d9eb41e25283e6152cbf55be70212336f033dfed9478047074e49",
+   "header": {
+    "SURVEY": "WISE 12 micron allsky release",
+    "CTYPE1": "RA---TAN",
+    "CDELT1": "-0.003",
+    "NAXIS1": "1000",
+    "NAXIS2": "1000"
+   },
+   "shape": [
+    1000,
+    1000
+   ],
+   "finite_share": 1.0,
+   "min_max": [
+    436.4542541503906,
+    7402.2197265625
+   ]
+  }
+ ]
+}

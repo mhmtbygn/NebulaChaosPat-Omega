@@ -1,0 +1,9 @@
+Family,Labelling rule (at scale s),Operator
+Filament,"skeleton pixel of the thinned Hessian ridge map, crossing number 2, nearly opposite neighbours",e eᵀ
+Edge,non-skeleton pixel with gradient magnitude above the 85th percentile,e eᵀ
+Corner,"skeleton pixel, crossing number 2, bent neighbours",I/2
+Loop,skeleton pixel bounding an enclosed hole of at most 256 s² pixels,I/2
+Branch,"skeleton pixel, crossing number 3 or more",I/2
+Break,skeleton end point or isolated point,0
+Directional flow,remaining pixel with coherence above 0.5,c e eᵀ
+Return-order,remaining pixel that is a local extremum along e (probe ±2s pixels),n nᵀ

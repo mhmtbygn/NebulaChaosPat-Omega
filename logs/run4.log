@@ -1,0 +1,9 @@
+..........                                                               [100%]
+10 passed in 1.47s
+=== nist
+Raw dense threshold bits 19 / 188
+SHA-256 of a counter (no entropy) 184 / 188
+NumPy PCG64 (implementation control) 186 / 188
+=== nist done in 131 s
+=== product
+=== product done in 208 s

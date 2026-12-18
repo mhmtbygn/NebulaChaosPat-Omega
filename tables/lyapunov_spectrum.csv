@@ -1,0 +1,5 @@
+Model,Largest exponent,Positive exponents (of 64),Sum of positive exponents,Kaplan-Yorke dimension,Sum of the 64 exponents
+KS,0.186,22,1.68,43.6,-6.40
+NITE (structure tensor),0.157,20,1.26,38.7,-7.05
+"NITE-Omega (M8, mu = 0.1)",0.083,16,0.54,31.4,-6.95
+Full proposed NITE,0.168,20,1.27,39.5,-7.02

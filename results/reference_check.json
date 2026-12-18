@@ -1,0 +1,2399 @@
+{
+ "kuramoto": {
+  "doi": "10.1143/PTP.55.356",
+  "found": true,
+  "title": "Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium",
+  "authors": [
+   [
+    "Kuramoto",
+    "Y."
+   ],
+   [
+    "Tsuzuki",
+    "T."
+   ]
+  ],
+  "container": "Progress of Theoretical Physics",
+  "short": "Progress of Theoretical Physics",
+  "volume": "55",
+  "issue": "2",
+  "page": "356-369",
+  "year": 1976,
+  "type": "journal-article",
+  "publisher": "Oxford University Press (OUP)"
+ },
+ "sivashinsky": {
+  "doi": "10.1016/0094-5765(77)90096-0",
+  "found": true,
+  "title": "Nonlinear analysis of hydrodynamic instability in laminar flames\u2014I. Derivation of basic equations",
+  "authors": [
+   [
+    "Sivashinsky",
+    "G.I."
+   ]
+  ],
+  "container": "Acta Astronautica",
+  "short": "Acta Astronautica",
+  "volume": "4",
+  "issue": "11-12",
+  "page": "1177-1206",
+  "year": 1977,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "kalogirou": {
+  "doi": "10.1098/rspa.2014.0932",
+  "found": true,
+  "title": "An in-depth numerical study of the two-dimensional Kuramoto\u2013Sivashinsky equation",
+  "authors": [
+   [
+    "Kalogirou",
+    "A."
+   ],
+   [
+    "Keaveny",
+    "E. E."
+   ],
+   [
+    "Papageorgiou",
+    "D. T."
+   ]
+  ],
+  "container": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "short": "Proc. R. Soc. A.",
+  "volume": "471",
+  "issue": "2179",
+  "page": "20140932",
+  "year": 2015,
+  "type": "journal-article",
+  "publisher": "The Royal Society"
+ },
+ "nicolaenko": {
+  "doi": "10.1016/0167-2789(85)90056-9",
+  "found": true,
+  "title": "Some global dynamical properties of the Kuramoto-Sivashinsky equations: Nonlinear stability and attractors",
+  "authors": [
+   [
+    "Nicolaenko",
+    "B."
+   ],
+   [
+    "Scheurer",
+    "B."
+   ],
+   [
+    "Temam",
+    "R."
+   ]
+  ],
+  "container": "Physica D: Nonlinear Phenomena",
+  "short": "Physica D: Nonlinear Phenomena",
+  "volume": "16",
+  "issue": "2",
+  "page": "155-183",
+  "year": 1985,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "ambrose": {
+  "doi": "10.1007/s00332-021-09748-8",
+  "found": true,
+  "title": "Global Solutions of the Two-Dimensional Kuramoto\u2013Sivashinsky Equation with a Linearly Growing Mode in Each Direction",
+  "authors": [
+   [
+    "Ambrose",
+    "David M."
+   ],
+   [
+    "Mazzucato",
+    "Anna L."
+   ]
+  ],
+  "container": "Journal of Nonlinear Science",
+  "short": "J Nonlinear Sci",
+  "volume": "31",
+  "issue": "6",
+  "page": "96",
+  "year": 2021,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "lariosyamazaki": {
+  "doi": "10.1016/j.physd.2020.132560",
+  "found": true,
+  "title": "On the well-posedness of an anisotropically-reduced two-dimensional Kuramoto\u2013Sivashinsky equation",
+  "authors": [
+   [
+    "Larios",
+    "Adam"
+   ],
+   [
+    "Yamazaki",
+    "Kazuo"
+   ]
+  ],
+  "container": "Physica D: Nonlinear Phenomena",
+  "short": "Physica D: Nonlinear Phenomena",
+  "volume": "411",
+  "issue": "",
+  "page": "132560",
+  "year": 2020,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "rostkrug": {
+  "doi": "10.1103/PhysRevLett.75.3894",
+  "found": true,
+  "title": "Anisotropic Kuramoto-Sivashinsky Equation for Surface Growth and Erosion",
+  "authors": [
+   [
+    "Rost",
+    "Martin"
+   ],
+   [
+    "Krug",
+    "Joachim"
+   ]
+  ],
+  "container": "Physical Review Letters",
+  "short": "Phys. Rev. Lett.",
+  "volume": "75",
+  "issue": "21",
+  "page": "3894-3897",
+  "year": 1995,
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)"
+ },
+ "paniconi": {
+  "doi": "10.1103/PhysRevE.56.2713",
+  "found": true,
+  "title": "Stationary, dynamical, and chaotic states of the two-dimensional damped Kuramoto-Sivashinsky equation",
+  "authors": [
+   [
+    "Paniconi",
+    "Marco"
+   ],
+   [
+    "Elder",
+    "K. R."
+   ]
+  ],
+  "container": "Physical Review E",
+  "short": "Phys. Rev. E",
+  "volume": "56",
+  "issue": "3",
+  "page": "2713-2721",
+  "year": 1997,
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)"
+ },
+ "cross": {
+  "doi": "10.1103/RevModPhys.65.851",
+  "found": true,
+  "title": "Pattern formation outside of equilibrium",
+  "authors": [
+   [
+    "Cross",
+    "M. C."
+   ],
+   [
+    "Hohenberg",
+    "P. C."
+   ]
+  ],
+  "container": "Reviews of Modern Physics",
+  "short": "Rev. Mod. Phys.",
+  "volume": "65",
+  "issue": "3",
+  "page": "851-1112",
+  "year": 1993,
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)"
+ },
+ "coxmatthews": {
+  "doi": "10.1006/jcph.2002.6995",
+  "found": true,
+  "title": "Exponential Time Differencing for Stiff Systems",
+  "authors": [
+   [
+    "Cox",
+    "S.M."
+   ],
+   [
+    "Matthews",
+    "P.C."
+   ]
+  ],
+  "container": "Journal of Computational Physics",
+  "short": "Journal of Computational Physics",
+  "volume": "176",
+  "issue": "2",
+  "page": "430-455",
+  "year": 2002,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "kassam": {
+  "doi": "10.1137/S1064827502410633",
+  "found": true,
+  "title": "Fourth-Order Time-Stepping for Stiff PDEs",
+  "authors": [
+   [
+    "Kassam",
+    "Aly-Khan"
+   ],
+   [
+    "Trefethen",
+    "Lloyd N."
+   ]
+  ],
+  "container": "SIAM Journal on Scientific Computing",
+  "short": "SIAM J. Sci. Comput.",
+  "volume": "26",
+  "issue": "4",
+  "page": "1214-1233",
+  "year": 2005,
+  "type": "journal-article",
+  "publisher": "Society for Industrial & Applied Mathematics (SIAM)"
+ },
+ "orszag": {
+  "doi": "10.1175/1520-0469(1971)028<1074:OTEOAI>2.0.CO;2",
+  "found": false,
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ "canuto": {
+  "doi": "10.1007/978-3-540-30726-6",
+  "found": true,
+  "title": "Spectral Methods",
+  "authors": [
+   [
+    "Canuto",
+    "Claudio"
+   ],
+   [
+    "Hussaini",
+    "M. Youssuff"
+   ],
+   [
+    "Quarteroni",
+    "Alfio"
+   ],
+   [
+    "Zang",
+    "Thomas A."
+   ]
+  ],
+  "container": "Scientific Computation",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "year": 2006,
+  "type": "book",
+  "publisher": "Springer Berlin Heidelberg"
+ },
+ "roache": {
+  "doi": "10.1115/1.1436090",
+  "found": true,
+  "title": "Code Verification by the Method of Manufactured Solutions",
+  "authors": [
+   [
+    "Roache",
+    "Patrick J."
+   ]
+  ],
+  "container": "Journal of Fluids Engineering",
+  "short": "",
+  "volume": "124",
+  "issue": "1",
+  "page": "4-10",
+  "year": 2001,
+  "type": "journal-article",
+  "publisher": "ASME International"
+ },
+ "benettin": {
+  "doi": "10.1007/BF02128236",
+  "found": true,
+  "title": "Lyapunov Characteristic Exponents for smooth dynamical systems and for hamiltonian systems; a method for computing all of them. Part 1: Theory",
+  "authors": [
+   [
+    "Benettin",
+    "Giancarlo"
+   ],
+   [
+    "Galgani",
+    "Luigi"
+   ],
+   [
+    "Giorgilli",
+    "Antonio"
+   ],
+   [
+    "Strelcyn",
+    "Jean-Marie"
+   ]
+  ],
+  "container": "Meccanica",
+  "short": "Meccanica",
+  "volume": "15",
+  "issue": "1",
+  "page": "9-20",
+  "year": 1980,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "kaplanyorke": {
+  "doi": "10.1007/BFb0064319",
+  "found": true,
+  "title": "Chaotic behavior of multidimensional difference equations",
+  "authors": [
+   [
+    "Kaplan",
+    "James L."
+   ],
+   [
+    "Yorke",
+    "James A."
+   ]
+  ],
+  "container": "Lecture Notes in Mathematics",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "204-227",
+  "year": 1979,
+  "type": "book-chapter",
+  "publisher": "Springer Berlin Heidelberg"
+ },
+ "edson": {
+  "doi": "10.1017/S1446181119000105",
+  "found": true,
+  "title": "LYAPUNOV EXPONENTS OF THE KURAMOTO\u2013SIVASHINSKY PDE",
+  "authors": [
+   [
+    "EDSON",
+    "RUSSELL A."
+   ],
+   [
+    "BUNDER",
+    "J. E."
+   ],
+   [
+    "MATTNER",
+    "TRENT W."
+   ],
+   [
+    "ROBERTS",
+    "A. J."
+   ]
+  ],
+  "container": "The ANZIAM Journal",
+  "short": "ANZIAM J.",
+  "volume": "61",
+  "issue": "3",
+  "page": "270-285",
+  "year": 2019,
+  "type": "journal-article",
+  "publisher": "Cambridge University Press (CUP)"
+ },
+ "pikovsky": {
+  "doi": "10.1017/CBO9781139343473",
+  "found": true,
+  "title": "Lyapunov Exponents",
+  "authors": [
+   [
+    "Pikovsky",
+    "Arkady"
+   ],
+   [
+    "Politi",
+    "Antonio"
+   ]
+  ],
+  "container": "",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "year": 2015,
+  "type": "monograph",
+  "publisher": "Cambridge University Press"
+ },
+ "laitel": {
+  "doi": "10.1007/978-1-4419-6987-3",
+  "found": true,
+  "title": "Transient Chaos",
+  "authors": [
+   [
+    "Lai",
+    "Ying-Cheng"
+   ],
+   [
+    "T\u00e9l",
+    "Tam\u00e1s"
+   ]
+  ],
+  "container": "Applied Mathematical Sciences",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "year": 2011,
+  "type": "book",
+  "publisher": "Springer New York"
+ },
+ "kass": {
+  "doi": "10.1016/0734-189X(87)90043-0",
+  "found": true,
+  "title": "Analyzing oriented patterns",
+  "authors": [
+   [
+    "Kass",
+    "Michael"
+   ],
+   [
+    "Witkin",
+    "Andrew"
+   ]
+  ],
+  "container": "Computer Vision, Graphics, and Image Processing",
+  "short": "Computer Vision, Graphics, and Image Processing",
+  "volume": "37",
+  "issue": "3",
+  "page": "362-385",
+  "year": 1987,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "weickert": {
+  "doi": "10.1023/A:1008009714131",
+  "found": true,
+  "title": "Coherence-Enhancing Diffusion Filtering",
+  "authors": [
+   [
+    "Weickert",
+    "Joachim"
+   ]
+  ],
+  "container": "International Journal of Computer Vision",
+  "short": "International Journal of Computer Vision",
+  "volume": "31",
+  "issue": "2-3",
+  "page": "111-127",
+  "year": 1999,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "bandt": {
+  "doi": "10.1103/PhysRevLett.88.174102",
+  "found": true,
+  "title": "Permutation Entropy: A Natural Complexity Measure for Time Series",
+  "authors": [
+   [
+    "Bandt",
+    "Christoph"
+   ],
+   [
+    "Pompe",
+    "Bernd"
+   ]
+  ],
+  "container": "Physical Review Letters",
+  "short": "Phys. Rev. Lett.",
+  "volume": "88",
+  "issue": "17",
+  "page": "174102",
+  "year": 2002,
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)"
+ },
+ "ribeiro": {
+  "doi": "10.1371/journal.pone.0040689",
+  "found": true,
+  "title": "Complexity-Entropy Causality Plane as a Complexity Measure for Two-Dimensional Patterns",
+  "authors": [
+   [
+    "Ribeiro",
+    "Haroldo V."
+   ],
+   [
+    "Zunino",
+    "Luciano"
+   ],
+   [
+    "Lenzi",
+    "Ervin K."
+   ],
+   [
+    "Santoro",
+    "Perseu A."
+   ],
+   [
+    "Mendes",
+    "Renio S."
+   ]
+  ],
+  "container": "PLoS ONE",
+  "short": "PLoS ONE",
+  "volume": "7",
+  "issue": "8",
+  "page": "e40689",
+  "year": 2012,
+  "type": "journal-article",
+  "publisher": "Public Library of Science (PLoS)"
+ },
+ "lopezruiz": {
+  "doi": "10.1016/0375-9601(95)00867-5",
+  "found": true,
+  "title": "A statistical measure of complexity",
+  "authors": [
+   [
+    "L\u00f3pez-Ruiz",
+    "R."
+   ],
+   [
+    "Mancini",
+    "H.L."
+   ],
+   [
+    "Calbet",
+    "X."
+   ]
+  ],
+  "container": "Physics Letters A",
+  "short": "Physics Letters A",
+  "volume": "209",
+  "issue": "5-6",
+  "page": "321-326",
+  "year": 1995,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "braunstein": {
+  "doi": "10.1007/s00026-006-0289-3",
+  "found": true,
+  "title": "The Laplacian of a Graph as a Density Matrix: A Basic Combinatorial Approach to Separability of Mixed States",
+  "authors": [
+   [
+    "Braunstein",
+    "Samuel L."
+   ],
+   [
+    "Ghosh",
+    "Sibasish"
+   ],
+   [
+    "Severini",
+    "Simone"
+   ]
+  ],
+  "container": "Annals of Combinatorics",
+  "short": "Ann. Comb.",
+  "volume": "10",
+  "issue": "3",
+  "page": "291-317",
+  "year": 2006,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "vonluxburg": {
+  "doi": "10.1007/s11222-007-9033-z",
+  "found": true,
+  "title": "A tutorial on spectral clustering",
+  "authors": [
+   [
+    "von Luxburg",
+    "Ulrike"
+   ]
+  ],
+  "container": "Statistics and Computing",
+  "short": "Stat Comput",
+  "volume": "17",
+  "issue": "4",
+  "page": "395-416",
+  "year": 2007,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "bonacich": {
+  "doi": "10.1080/0022250X.1972.9989806",
+  "found": true,
+  "title": "Factoring and weighting approaches to status scores and clique identification",
+  "authors": [
+   [
+    "Bonacich",
+    "Phillip"
+   ]
+  ],
+  "container": "The Journal of Mathematical Sociology",
+  "short": "The Journal of Mathematical Sociology",
+  "volume": "2",
+  "issue": "1",
+  "page": "113-120",
+  "year": 1972,
+  "type": "journal-article",
+  "publisher": "Informa UK Limited"
+ },
+ "edelsbrunner": {
+  "doi": "10.1007/s00454-002-2885-2",
+  "found": true,
+  "title": "Topological Persistence and Simplification",
+  "authors": [
+   [
+    "Edelsbrunner",
+    ""
+   ],
+   [
+    "Letscher",
+    ""
+   ],
+   [
+    "Zomorodian",
+    ""
+   ]
+  ],
+  "container": "Discrete &amp; Computational Geometry",
+  "short": "Discrete Comput Geom",
+  "volume": "28",
+  "issue": "4",
+  "page": "511-533",
+  "year": 2002,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "otter": {
+  "doi": "10.1140/epjds/s13688-017-0109-5",
+  "found": true,
+  "title": "A roadmap for the computation of persistent homology",
+  "authors": [
+   [
+    "Otter",
+    "Nina"
+   ],
+   [
+    "Porter",
+    "Mason A"
+   ],
+   [
+    "Tillmann",
+    "Ulrike"
+   ],
+   [
+    "Grindrod",
+    "Peter"
+   ],
+   [
+    "Harrington",
+    "Heather A"
+   ]
+  ],
+  "container": "EPJ Data Science",
+  "short": "EPJ Data Sci.",
+  "volume": "6",
+  "issue": "1",
+  "page": "17",
+  "year": 2017,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "theiler": {
+  "doi": "10.1016/0167-2789(92)90102-S",
+  "found": true,
+  "title": "Testing for nonlinearity in time series: the method of surrogate data",
+  "authors": [
+   [
+    "Theiler",
+    "James"
+   ],
+   [
+    "Eubank",
+    "Stephen"
+   ],
+   [
+    "Longtin",
+    "Andr\u00e9"
+   ],
+   [
+    "Galdrikian",
+    "Bryan"
+   ],
+   [
+    "Doyne Farmer",
+    "J."
+   ]
+  ],
+  "container": "Physica D: Nonlinear Phenomena",
+  "short": "Physica D: Nonlinear Phenomena",
+  "volume": "58",
+  "issue": "1-4",
+  "page": "77-94",
+  "year": 1992,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "schreiber": {
+  "doi": "10.1103/PhysRevLett.77.635",
+  "found": true,
+  "title": "Improved Surrogate Data for Nonlinearity Tests",
+  "authors": [
+   [
+    "Schreiber",
+    "Thomas"
+   ],
+   [
+    "Schmitz",
+    "Andreas"
+   ]
+  ],
+  "container": "Physical Review Letters",
+  "short": "Phys. Rev. Lett.",
+  "volume": "77",
+  "issue": "4",
+  "page": "635-638",
+  "year": 1996,
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)"
+ },
+ "hester2008": {
+  "doi": "10.1146/annurev.astro.45.051806.110608",
+  "found": true,
+  "title": "The Crab Nebula: An Astrophysical Chimera",
+  "authors": [
+   [
+    "Hester",
+    "J. Jeff"
+   ]
+  ],
+  "container": "Annual Review of Astronomy and Astrophysics",
+  "short": "Annu. Rev. Astron. Astrophys.",
+  "volume": "46",
+  "issue": "1",
+  "page": "127-155",
+  "year": 2008,
+  "type": "journal-article",
+  "publisher": "Annual Reviews"
+ },
+ "hester1996": {
+  "doi": "10.1086/176643",
+  "found": true,
+  "title": "WFPC2 Studies of the Crab Nebula. III. Magnetic Rayleigh-Taylor Instabilities and the Origin of the Filaments",
+  "authors": [
+   [
+    "Hester",
+    "J. Jeff"
+   ],
+   [
+    "Stone",
+    "James M."
+   ],
+   [
+    "Scowen",
+    "Paul A."
+   ],
+   [
+    "Jun",
+    "Byung-Il"
+   ],
+   [
+    "Gallagher",
+    "John S., III"
+   ],
+   [
+    "Norman",
+    "Michael L."
+   ],
+   [
+    "Ballester",
+    "Gilda E."
+   ],
+   [
+    "Burrows",
+    "Christopher J."
+   ],
+   [
+    "Casertano",
+    "Stefano"
+   ],
+   [
+    "Clarke",
+    "John T."
+   ],
+   [
+    "Crisp",
+    "David"
+   ],
+   [
+    "Griffiths",
+    "Richard E."
+   ],
+   [
+    "Hoessel",
+    "John G."
+   ],
+   [
+    "Holtzman",
+    "Jon A."
+   ],
+   [
+    "Krist",
+    "John"
+   ],
+   [
+    "Mould",
+    "Jeremy R."
+   ],
+   [
+    "Sankrit",
+    "Ravi"
+   ],
+   [
+    "Stapelfeldt",
+    "Karl R."
+   ],
+   [
+    "Trauger",
+    "John T."
+   ],
+   [
+    "Watson",
+    "Alan"
+   ],
+   [
+    "Westphal",
+    "James A."
+   ]
+  ],
+  "container": "The Astrophysical Journal",
+  "short": "ApJ",
+  "volume": "456",
+  "issue": "",
+  "page": "225",
+  "year": 1996,
+  "type": "journal-article",
+  "publisher": "American Astronomical Society"
+ },
+ "temim": {
+  "doi": "10.3847/2041-8213/ad50d1",
+  "found": true,
+  "title": "Dissecting the Crab Nebula with JWST: Pulsar Wind, Dusty Filaments, and Ni/Fe Abundance Constraints on the Explosion Mechanism",
+  "authors": [
+   [
+    "Temim",
+    "Tea"
+   ],
+   [
+    "Laming",
+    "J. Martin"
+   ],
+   [
+    "Kavanagh",
+    "P. J."
+   ],
+   [
+    "Smith",
+    "Nathan"
+   ],
+   [
+    "Slane",
+    "Patrick"
+   ],
+   [
+    "Blair",
+    "William P."
+   ],
+   [
+    "De Looze",
+    "Ilse"
+   ],
+   [
+    "Bucciantini",
+    "Niccol\u00f2"
+   ],
+   [
+    "Jerkstrand",
+    "Anders"
+   ],
+   [
+    "Gountanis",
+    "Nicole Marcelina"
+   ],
+   [
+    "Sankrit",
+    "Ravi"
+   ],
+   [
+    "Milisavljevic",
+    "Dan"
+   ],
+   [
+    "Rest",
+    "Armin"
+   ],
+   [
+    "Lyutikov",
+    "Maxim"
+   ],
+   [
+    "DePasquale",
+    "Joseph"
+   ],
+   [
+    "Martin",
+    "Thomas"
+   ],
+   [
+    "Drissen",
+    "Laurent"
+   ],
+   [
+    "Raymond",
+    "John"
+   ],
+   [
+    "Fox",
+    "Ori D."
+   ],
+   [
+    "Modjaz",
+    "Maryam"
+   ],
+   [
+    "Spitkovsky",
+    "Anatoly"
+   ],
+   [
+    "Strolger",
+    "Louis-Gregory"
+   ]
+  ],
+  "container": "The Astrophysical Journal Letters",
+  "short": "ApJL",
+  "volume": "968",
+  "issue": "2",
+  "page": "L18",
+  "year": 2024,
+  "type": "journal-article",
+  "publisher": "American Astronomical Society"
+ },
+ "wright": {
+  "doi": "10.1088/0004-6256/140/6/1868",
+  "found": true,
+  "title": "THE WIDE-FIELD INFRARED SURVEY EXPLORER (WISE): MISSION DESCRIPTION AND INITIAL ON-ORBIT PERFORMANCE",
+  "authors": [
+   [
+    "Wright",
+    "Edward L."
+   ],
+   [
+    "Eisenhardt",
+    "Peter R. M."
+   ],
+   [
+    "Mainzer",
+    "Amy K."
+   ],
+   [
+    "Ressler",
+    "Michael E."
+   ],
+   [
+    "Cutri",
+    "Roc M."
+   ],
+   [
+    "Jarrett",
+    "Thomas"
+   ],
+   [
+    "Kirkpatrick",
+    "J. Davy"
+   ],
+   [
+    "Padgett",
+    "Deborah"
+   ],
+   [
+    "McMillan",
+    "Robert S."
+   ],
+   [
+    "Skrutskie",
+    "Michael"
+   ],
+   [
+    "Stanford",
+    "S. A."
+   ],
+   [
+    "Cohen",
+    "Martin"
+   ],
+   [
+    "Walker",
+    "Russell G."
+   ],
+   [
+    "Mather",
+    "John C."
+   ],
+   [
+    "Leisawitz",
+    "David"
+   ],
+   [
+    "Gautier",
+    "Thomas N."
+   ],
+   [
+    "McLean",
+    "Ian"
+   ],
+   [
+    "Benford",
+    "Dominic"
+   ],
+   [
+    "Lonsdale",
+    "Carol J."
+   ],
+   [
+    "Blain",
+    "Andrew"
+   ],
+   [
+    "Mendez",
+    "Bryan"
+   ],
+   [
+    "Irace",
+    "William R."
+   ],
+   [
+    "Duval",
+    "Valerie"
+   ],
+   [
+    "Liu",
+    "Fengchuan"
+   ],
+   [
+    "Royer",
+    "Don"
+   ],
+   [
+    "Heinrichsen",
+    "Ingolf"
+   ],
+   [
+    "Howard",
+    "Joan"
+   ],
+   [
+    "Shannon",
+    "Mark"
+   ],
+   [
+    "Kendall",
+    "Martha"
+   ],
+   [
+    "Walsh",
+    "Amy L."
+   ],
+   [
+    "Larsen",
+    "Mark"
+   ],
+   [
+    "Cardon",
+    "Joel G."
+   ],
+   [
+    "Schick",
+    "Scott"
+   ],
+   [
+    "Schwalm",
+    "Mark"
+   ],
+   [
+    "Abid",
+    "Mohamed"
+   ],
+   [
+    "Fabinsky",
+    "Beth"
+   ],
+   [
+    "Naes",
+    "Larry"
+   ],
+   [
+    "Tsai",
+    "Chao-Wei"
+   ]
+  ],
+  "container": "The Astronomical Journal",
+  "short": "The Astronomical Journal",
+  "volume": "140",
+  "issue": "6",
+  "page": "1868-1881",
+  "year": 2010,
+  "type": "journal-article",
+  "publisher": "American Astronomical Society"
+ },
+ "lasker": {
+  "doi": "10.1088/0004-6256/136/2/735",
+  "found": true,
+  "title": "THE SECOND-GENERATION GUIDE STAR CATALOG: DESCRIPTION AND PROPERTIES",
+  "authors": [
+   [
+    "Lasker",
+    "Barry M."
+   ],
+   [
+    "Lattanzi",
+    "Mario G."
+   ],
+   [
+    "McLean",
+    "Brian J."
+   ],
+   [
+    "Bucciarelli",
+    "Beatrice"
+   ],
+   [
+    "Drimmel",
+    "Ronald"
+   ],
+   [
+    "Garcia",
+    "Jorge"
+   ],
+   [
+    "Greene",
+    "Gretchen"
+   ],
+   [
+    "Guglielmetti",
+    "Fabrizia"
+   ],
+   [
+    "Hanley",
+    "Christopher"
+   ],
+   [
+    "Hawkins",
+    "George"
+   ],
+   [
+    "Laidler",
+    "Victoria G."
+   ],
+   [
+    "Loomis",
+    "Charles"
+   ],
+   [
+    "Meakes",
+    "Michael"
+   ],
+   [
+    "Mignani",
+    "Roberto"
+   ],
+   [
+    "Morbidelli",
+    "Roberto"
+   ],
+   [
+    "Morrison",
+    "Jane"
+   ],
+   [
+    "Pannunzio",
+    "Renato"
+   ],
+   [
+    "Rosenberg",
+    "Amy"
+   ],
+   [
+    "Sarasso",
+    "Maria"
+   ],
+   [
+    "Smart",
+    "Richard L."
+   ],
+   [
+    "Spagna",
+    "Alessandro"
+   ],
+   [
+    "Sturch",
+    "Conrad R."
+   ],
+   [
+    "Volpicelli",
+    "Antonio"
+   ],
+   [
+    "White",
+    "Richard L."
+   ],
+   [
+    "Wolfe",
+    "David"
+   ],
+   [
+    "Zacchei",
+    "Andrea"
+   ]
+  ],
+  "container": "The Astronomical Journal",
+  "short": "The Astronomical Journal",
+  "volume": "136",
+  "issue": "2",
+  "page": "735-766",
+  "year": 2008,
+  "type": "journal-article",
+  "publisher": "American Astronomical Society"
+ },
+ "koenig": {
+  "doi": "10.1086/592322",
+  "found": true,
+  "title": "Clustered and Triggered Star Formation in W5: Observations with<i>Spitzer</i>",
+  "authors": [
+   [
+    "Koenig",
+    "Xavier P."
+   ],
+   [
+    "Allen",
+    "Lori E."
+   ],
+   [
+    "Gutermuth",
+    "Robert A."
+   ],
+   [
+    "Hora",
+    "Joseph L."
+   ],
+   [
+    "Brunt",
+    "Christopher M."
+   ],
+   [
+    "Muzerolle",
+    "James"
+   ]
+  ],
+  "container": "The Astrophysical Journal",
+  "short": "Astrophysical Journal",
+  "volume": "688",
+  "issue": "2",
+  "page": "1142-1158",
+  "year": 2008,
+  "type": "journal-article",
+  "publisher": "American Astronomical Society"
+ },
+ "nist22": {
+  "doi": "10.6028/NIST.SP.800-22r1a",
+  "found": true,
+  "title": "A statistical test suite for random and pseudorandom number generators for cryptographic applications",
+  "authors": [
+   [
+    "Bassham",
+    "L E"
+   ],
+   [
+    "Rukhin",
+    "A L"
+   ],
+   [
+    "Soto",
+    "J"
+   ],
+   [
+    "Nechvatal",
+    "J R"
+   ],
+   [
+    "Smid",
+    "M E"
+   ],
+   [
+    "Barker",
+    "E B"
+   ],
+   [
+    "Leigh",
+    "S D"
+   ],
+   [
+    "Levenson",
+    "M"
+   ],
+   [
+    "Vangel",
+    "M"
+   ],
+   [
+    "Banks",
+    "D L"
+   ],
+   [
+    "Heckert",
+    "N A"
+   ],
+   [
+    "Dray",
+    "J F"
+   ],
+   [
+    "Vo",
+    "S"
+   ]
+  ],
+  "container": "",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "year": 2010,
+  "type": "report",
+  "publisher": "National Institute of Standards and Technology"
+ },
+ "nist90b": {
+  "doi": "10.6028/NIST.SP.800-90B",
+  "found": true,
+  "title": "Recommendation for the entropy sources used for random bit generation",
+  "authors": [
+   [
+    "Turan",
+    "Meltem S\u00f6nmez"
+   ],
+   [
+    "Barker",
+    "Elaine"
+   ],
+   [
+    "Kelsey",
+    "John"
+   ],
+   [
+    "McKay",
+    "Kerry A"
+   ],
+   [
+    "Baish",
+    "Mary L"
+   ],
+   [
+    "Boyle",
+    "Mike"
+   ]
+  ],
+  "container": "",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "year": 2018,
+  "type": "report",
+  "publisher": "National Institute of Standards and Technology"
+ },
+ "kocarev": {
+  "doi": "10.1109/7384.963463",
+  "found": true,
+  "title": "Chaos-based cryptography: a brief overview",
+  "authors": [
+   [
+    "Kocarev",
+    "L."
+   ]
+  ],
+  "container": "IEEE Circuits and Systems Magazine",
+  "short": "IEEE Circuits Syst. Mag.",
+  "volume": "1",
+  "issue": "3",
+  "page": "6-21",
+  "year": 2001,
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "alvarez": {
+  "doi": "10.1142/S0218127406015970",
+  "found": true,
+  "title": "SOME BASIC CRYPTOGRAPHIC REQUIREMENTS FOR CHAOS-BASED CRYPTOSYSTEMS",
+  "authors": [
+   [
+    "ALVAREZ",
+    "GONZALO"
+   ],
+   [
+    "LI",
+    "SHUJUN"
+   ]
+  ],
+  "container": "International Journal of Bifurcation and Chaos",
+  "short": "Int. J. Bifurcation Chaos",
+  "volume": "16",
+  "issue": "08",
+  "page": "2129-2151",
+  "year": 2006,
+  "type": "journal-article",
+  "publisher": "World Scientific Pub Co Pte Ltd"
+ },
+ "preishuber": {
+  "doi": "10.1109/TIFS.2018.2812080",
+  "found": true,
+  "title": "Depreciating Motivation and Empirical Security Analysis of Chaos-Based Image and Video Encryption",
+  "authors": [
+   [
+    "Preishuber",
+    "Mario"
+   ],
+   [
+    "Hutter",
+    "Thomas"
+   ],
+   [
+    "Katzenbeisser",
+    "Stefan"
+   ],
+   [
+    "Uhl",
+    "Andreas"
+   ]
+  ],
+  "container": "IEEE Transactions on Information Forensics and Security",
+  "short": "IEEE Trans.Inform.Forensic Secur.",
+  "volume": "13",
+  "issue": "9",
+  "page": "2137-2150",
+  "year": 2018,
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "wilcoxon": {
+  "doi": "10.2307/3001968",
+  "found": true,
+  "title": "Individual Comparisons by Ranking Methods",
+  "authors": [
+   [
+    "Wilcoxon",
+    "Frank"
+   ]
+  ],
+  "container": "Biometrics Bulletin",
+  "short": "Biometrics Bulletin",
+  "volume": "1",
+  "issue": "6",
+  "page": "80",
+  "year": 1945,
+  "type": "journal-article",
+  "publisher": "JSTOR"
+ },
+ "friedman": {
+  "doi": "10.1080/01621459.1937.10503522",
+  "found": true,
+  "title": "The Use of Ranks to Avoid the Assumption of Normality Implicit in the Analysis of Variance",
+  "authors": [
+   [
+    "Friedman",
+    "Milton"
+   ]
+  ],
+  "container": "Journal of the American Statistical Association",
+  "short": "Journal of the American Statistical Association",
+  "volume": "32",
+  "issue": "200",
+  "page": "675-701",
+  "year": 1937,
+  "type": "journal-article",
+  "publisher": "Informa UK Limited"
+ },
+ "efron": {
+  "doi": "10.1214/aos/1176344552",
+  "found": true,
+  "title": "Bootstrap Methods: Another Look at the Jackknife",
+  "authors": [
+   [
+    "Efron",
+    "B."
+   ]
+  ],
+  "container": "The Annals of Statistics",
+  "short": "Ann. Statist.",
+  "volume": "7",
+  "issue": "1",
+  "page": "1-26",
+  "year": 1979,
+  "type": "journal-article",
+  "publisher": "Institute of Mathematical Statistics"
+ },
+ "cliff": {
+  "doi": "10.1037/0033-2909.114.3.494",
+  "found": true,
+  "title": "Dominance statistics: Ordinal analyses to answer ordinal questions.",
+  "authors": [
+   [
+    "Cliff",
+    "Norman"
+   ]
+  ],
+  "container": "Psychological Bulletin",
+  "short": "Psychological Bulletin",
+  "volume": "114",
+  "issue": "3",
+  "page": "494-509",
+  "year": 1993,
+  "type": "journal-article",
+  "publisher": "American Psychological Association (APA)"
+ },
+ "kerby": {
+  "doi": "10.2466/11.IT.3.1",
+  "found": true,
+  "title": "The Simple Difference Formula: An Approach to Teaching Nonparametric Correlation",
+  "authors": [
+   [
+    "Kerby",
+    "Dave S."
+   ]
+  ],
+  "container": "Comprehensive Psychology",
+  "short": "Comprehensive Psychology",
+  "volume": "3",
+  "issue": "",
+  "page": "11.IT.3.1",
+  "year": 2014,
+  "type": "journal-article",
+  "publisher": "Ammons Scientific"
+ },
+ "marino": {
+  "doi": "10.1016/j.jtbi.2008.04.011",
+  "found": true,
+  "title": "A methodology for performing global uncertainty and sensitivity analysis in systems biology",
+  "authors": [
+   [
+    "Marino",
+    "Simeone"
+   ],
+   [
+    "Hogue",
+    "Ian B."
+   ],
+   [
+    "Ray",
+    "Christian J."
+   ],
+   [
+    "Kirschner",
+    "Denise E."
+   ]
+  ],
+  "container": "Journal of Theoretical Biology",
+  "short": "Journal of Theoretical Biology",
+  "volume": "254",
+  "issue": "1",
+  "page": "178-196",
+  "year": 2008,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "mckay": {
+  "doi": "10.1080/00401706.1979.10489755",
+  "found": true,
+  "title": "Comparison of Three Methods for Selecting Values of Input Variables in the Analysis of Output from a Computer Code",
+  "authors": [
+   [
+    "McKay",
+    "M. D."
+   ],
+   [
+    "Beckman",
+    "R. J."
+   ],
+   [
+    "Conover",
+    "W. J."
+   ]
+  ],
+  "container": "Technometrics",
+  "short": "Technometrics",
+  "volume": "21",
+  "issue": "2",
+  "page": "239-245",
+  "year": 1979,
+  "type": "journal-article",
+  "publisher": "Informa UK Limited"
+ },
+ "wittenberg": {
+  "doi": "10.1063/1.166419",
+  "found": true,
+  "title": "Scale and space localization in the Kuramoto\u2013Sivashinsky equation",
+  "authors": [
+   [
+    "Wittenberg",
+    "Ralf W."
+   ],
+   [
+    "Holmes",
+    "Philip"
+   ]
+  ],
+  "container": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+  "short": "",
+  "volume": "9",
+  "issue": "2",
+  "page": "452-465",
+  "year": 1999,
+  "type": "journal-article",
+  "publisher": "AIP Publishing"
+ },
+ "cryptoswing": {
+  "doi": "10.1038/s41598-026-76723-2",
+  "found": true,
+  "title": "Cryptoswing: a novel key generation system based on chaotic pendulum dynamics",
+  "authors": [
+   [
+    "Er\u00f6z",
+    "Ey\u00fcp"
+   ],
+   [
+    "Tany\u0131ld\u0131z\u0131",
+    "Erkan"
+   ],
+   [
+    "\u00d6zkaynak",
+    "Fatih"
+   ]
+  ],
+  "container": "Scientific Reports",
+  "short": "Sci Rep",
+  "volume": "16",
+  "issue": "1",
+  "page": "42138",
+  "year": 2026,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "patro": {
+  "doi": "10.1038/s41598-026-70703-2",
+  "found": true,
+  "title": "Reversible cross-channel coupling and dynamic diffusion for secure chaos-based color image encryption",
+  "authors": [
+   [
+    "Patro",
+    "K. Abhimanyu Kumar"
+   ]
+  ],
+  "container": "Scientific Reports",
+  "short": "Sci Rep",
+  "volume": "16",
+  "issue": "1",
+  "page": "39482",
+  "year": 2026,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "gudhi": {
+  "doi": "10.1007/978-3-662-44199-2_28",
+  "found": true,
+  "title": "The Gudhi Library: Simplicial Complexes and Persistent Homology",
+  "authors": [
+   [
+    "Maria",
+    "Cl\u00e9ment"
+   ],
+   [
+    "Boissonnat",
+    "Jean-Daniel"
+   ],
+   [
+    "Glisse",
+    "Marc"
+   ],
+   [
+    "Yvinec",
+    "Mariette"
+   ]
+  ],
+  "container": "Lecture Notes in Computer Science",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "167-174",
+  "year": 2014,
+  "type": "book-chapter",
+  "publisher": "Springer Berlin Heidelberg"
+ },
+ "lecuyer": {
+  "doi": "10.1145/1268776.1268777",
+  "found": true,
+  "title": "TestU01",
+  "authors": [
+   [
+    "L'Ecuyer",
+    "Pierre"
+   ],
+   [
+    "Simard",
+    "Richard"
+   ]
+  ],
+  "container": "ACM Transactions on Mathematical Software",
+  "short": "ACM Trans. Math. Softw.",
+  "volume": "33",
+  "issue": "4",
+  "page": "1-40",
+  "year": 2007,
+  "type": "journal-article",
+  "publisher": "Association for Computing Machinery (ACM)"
+ },
+ "grebogi": {
+  "doi": "10.1016/0167-2789(83)90126-4",
+  "found": true,
+  "title": "Crises, sudden changes in chaotic attractors, and transient chaos",
+  "authors": [
+   [
+    "Grebogi",
+    "Celso"
+   ],
+   [
+    "Ott",
+    "Edward"
+   ],
+   [
+    "Yorke",
+    "James A."
+   ]
+  ],
+  "container": "Physica D: Nonlinear Phenomena",
+  "short": "Physica D: Nonlinear Phenomena",
+  "volume": "7",
+  "issue": "1-3",
+  "page": "181-200",
+  "year": 1983,
+  "type": "journal-article",
+  "publisher": "Elsevier BV"
+ },
+ "astropy": {
+  "doi": "10.3847/1538-4357/ac7c74",
+  "found": true,
+  "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package*",
+  "authors": [
+   [
+    "The Astropy Collaboration",
+    ""
+   ],
+   [
+    "Price-Whelan",
+    "Adrian M."
+   ],
+   [
+    "Lim",
+    "Pey Lian"
+   ],
+   [
+    "Earl",
+    "Nicholas"
+   ],
+   [
+    "Starkman",
+    "Nathaniel"
+   ],
+   [
+    "Bradley",
+    "Larry"
+   ],
+   [
+    "Shupe",
+    "David L."
+   ],
+   [
+    "Patil",
+    "Aarya A."
+   ],
+   [
+    "Corrales",
+    "Lia"
+   ],
+   [
+    "Brasseur",
+    "C. E."
+   ],
+   [
+    "N\u00f6the",
+    "Maximilian"
+   ],
+   [
+    "Donath",
+    "Axel"
+   ],
+   [
+    "Tollerud",
+    "Erik"
+   ],
+   [
+    "Morris",
+    "Brett M."
+   ],
+   [
+    "Ginsburg",
+    "Adam"
+   ],
+   [
+    "Vaher",
+    "Eero"
+   ],
+   [
+    "Weaver",
+    "Benjamin A."
+   ],
+   [
+    "Tocknell",
+    "James"
+   ],
+   [
+    "Jamieson",
+    "William"
+   ],
+   [
+    "van Kerkwijk",
+    "Marten H."
+   ],
+   [
+    "Robitaille",
+    "Thomas P."
+   ],
+   [
+    "Merry",
+    "Bruce"
+   ],
+   [
+    "Bachetti",
+    "Matteo"
+   ],
+   [
+    "G\u00fcnther",
+    "H. Moritz"
+   ],
+   [
+    "Paper Authors",
+    ""
+   ],
+   [
+    "Aldcroft",
+    "Thomas L."
+   ],
+   [
+    "Alvarado-Montes",
+    "Jaime A."
+   ],
+   [
+    "Archibald",
+    "Anne M."
+   ],
+   [
+    "B\u00f3di",
+    "Attila"
+   ],
+   [
+    "Bapat",
+    "Shreyas"
+   ],
+   [
+    "Barentsen",
+    "Geert"
+   ],
+   [
+    "Baz\u00e1n",
+    "Juanjo"
+   ],
+   [
+    "Biswas",
+    "Manish"
+   ],
+   [
+    "Boquien",
+    "M\u00e9d\u00e9ric"
+   ],
+   [
+    "Burke",
+    "D. J."
+   ],
+   [
+    "Cara",
+    "Daria"
+   ],
+   [
+    "Cara",
+    "Mihai"
+   ],
+   [
+    "Conroy",
+    "Kyle E"
+   ],
+   [
+    "Conseil",
+    "Simon"
+   ],
+   [
+    "Craig",
+    "Matthew W."
+   ],
+   [
+    "Cross",
+    "Robert M."
+   ],
+   [
+    "Cruz",
+    "Kelle L."
+   ],
+   [
+    "D\u2019Eugenio",
+    "Francesco"
+   ],
+   [
+    "Dencheva",
+    "Nadia"
+   ],
+   [
+    "Devillepoix",
+    "Hadrien A. R."
+   ],
+   [
+    "Dietrich",
+    "J\u00f6rg P."
+   ],
+   [
+    "Eigenbrot",
+    "Arthur Davis"
+   ],
+   [
+    "Erben",
+    "Thomas"
+   ],
+   [
+    "Ferreira",
+    "Leonardo"
+   ],
+   [
+    "Foreman-Mackey",
+    "Daniel"
+   ],
+   [
+    "Fox",
+    "Ryan"
+   ],
+   [
+    "Freij",
+    "Nabil"
+   ],
+   [
+    "Garg",
+    "Suyog"
+   ],
+   [
+    "Geda",
+    "Robel"
+   ],
+   [
+    "Glattly",
+    "Lauren"
+   ],
+   [
+    "Gondhalekar",
+    "Yash"
+   ],
+   [
+    "Gordon",
+    "Karl D."
+   ],
+   [
+    "Grant",
+    "David"
+   ],
+   [
+    "Greenfield",
+    "Perry"
+   ],
+   [
+    "Groener",
+    "Austen M."
+   ],
+   [
+    "Guest",
+    "Steve"
+   ],
+   [
+    "Gurovich",
+    "Sebastian"
+   ],
+   [
+    "Handberg",
+    "Rasmus"
+   ],
+   [
+    "Hart",
+    "Akeem"
+   ],
+   [
+    "Hatfield-Dodds",
+    "Zac"
+   ],
+   [
+    "Homeier",
+    "Derek"
+   ],
+   [
+    "Hosseinzadeh",
+    "Griffin"
+   ],
+   [
+    "Jenness",
+    "Tim"
+   ],
+   [
+    "Jones",
+    "Craig K."
+   ],
+   [
+    "Joseph",
+    "Prajwel"
+   ],
+   [
+    "Kalmbach",
+    "J. Bryce"
+   ],
+   [
+    "Karamehmetoglu",
+    "Emir"
+   ],
+   [
+    "Ka\u0142uszy\u0144ski",
+    "Miko\u0142aj"
+   ],
+   [
+    "Kelley",
+    "Michael S. P."
+   ],
+   [
+    "Kern",
+    "Nicholas"
+   ],
+   [
+    "Kerzendorf",
+    "Wolfgang E."
+   ],
+   [
+    "Koch",
+    "Eric W."
+   ],
+   [
+    "Kulumani",
+    "Shankar"
+   ],
+   [
+    "Lee",
+    "Antony"
+   ],
+   [
+    "Ly",
+    "Chun"
+   ],
+   [
+    "Ma",
+    "Zhiyuan"
+   ],
+   [
+    "MacBride",
+    "Conor"
+   ],
+   [
+    "Maljaars",
+    "Jakob M."
+   ],
+   [
+    "Muna",
+    "Demitri"
+   ],
+   [
+    "Murphy",
+    "N. A."
+   ],
+   [
+    "Norman",
+    "Henrik"
+   ],
+   [
+    "O\u2019Steen",
+    "Richard"
+   ],
+   [
+    "Oman",
+    "Kyle A."
+   ],
+   [
+    "Pacifici",
+    "Camilla"
+   ],
+   [
+    "Pascual",
+    "Sergio"
+   ],
+   [
+    "Pascual-Granado",
+    "J."
+   ],
+   [
+    "Patil",
+    "Rohit R."
+   ],
+   [
+    "Perren",
+    "Gabriel I"
+   ],
+   [
+    "Pickering",
+    "Timothy E."
+   ],
+   [
+    "Rastogi",
+    "Tanuj"
+   ],
+   [
+    "Roulston",
+    "Benjamin R."
+   ],
+   [
+    "Ryan",
+    "Daniel F"
+   ],
+   [
+    "Rykoff",
+    "Eli S."
+   ],
+   [
+    "Sabater",
+    "Jose"
+   ],
+   [
+    "Sakurikar",
+    "Parikshit"
+   ],
+   [
+    "Salgado",
+    "Jes\u00fas"
+   ],
+   [
+    "Sanghi",
+    "Aniket"
+   ],
+   [
+    "Saunders",
+    "Nicholas"
+   ],
+   [
+    "Savchenko",
+    "Volodymyr"
+   ],
+   [
+    "Schwardt",
+    "Ludwig"
+   ],
+   [
+    "Seifert-Eckert",
+    "Michael"
+   ],
+   [
+    "Shih",
+    "Albert Y."
+   ],
+   [
+    "Jain",
+    "Anany Shrey"
+   ],
+   [
+    "Shukla",
+    "Gyanendra"
+   ],
+   [
+    "Sick",
+    "Jonathan"
+   ],
+   [
+    "Simpson",
+    "Chris"
+   ],
+   [
+    "Singanamalla",
+    "Sudheesh"
+   ],
+   [
+    "Singer",
+    "Leo P."
+   ],
+   [
+    "Singhal",
+    "Jaladh"
+   ],
+   [
+    "Sinha",
+    "Manodeep"
+   ],
+   [
+    "Sip\u0151cz",
+    "Brigitta M."
+   ],
+   [
+    "Spitler",
+    "Lee R."
+   ],
+   [
+    "Stansby",
+    "David"
+   ],
+   [
+    "Streicher",
+    "Ole"
+   ],
+   [
+    "\u0160umak",
+    "Jani"
+   ],
+   [
+    "Swinbank",
+    "John D."
+   ],
+   [
+    "Taranu",
+    "Dan S."
+   ],
+   [
+    "Tewary",
+    "Nikita"
+   ],
+   [
+    "Tremblay",
+    "Grant R."
+   ],
+   [
+    "Val-Borro",
+    "Miguel de"
+   ],
+   [
+    "Van Kooten",
+    "Samuel J."
+   ],
+   [
+    "Vasovi\u0107",
+    "Zlatan"
+   ],
+   [
+    "Verma",
+    "Shresth"
+   ],
+   [
+    "de Miranda Cardoso",
+    "Jos\u00e9 Vin\u00edcius"
+   ],
+   [
+    "Williams",
+    "Peter K. G."
+   ],
+   [
+    "Wilson",
+    "Tom J."
+   ],
+   [
+    "Winkel",
+    "Benjamin"
+   ],
+   [
+    "Wood-Vasey",
+    "W. M."
+   ],
+   [
+    "Xue",
+    "Rui"
+   ],
+   [
+    "Yoachim",
+    "Peter"
+   ],
+   [
+    "Zhang",
+    "Chen"
+   ],
+   [
+    "Zonca",
+    "Andrea"
+   ],
+   [
+    "Astropy Project Contributors",
+    ""
+   ]
+  ],
+  "container": "The Astrophysical Journal",
+  "short": "ApJ",
+  "volume": "935",
+  "issue": "2",
+  "page": "167",
+  "year": 2022,
+  "type": "journal-article",
+  "publisher": "American Astronomical Society"
+ },
+ "holm_jstor": {
+  "doi": "10.2307/4615733",
+  "found": false,
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "shapley": {
+  "doi": "10.1515/9781400881970-018",
+  "found": true,
+  "title": "A Value for n-Person Games",
+  "authors": [
+   [
+    "Shapley",
+    "L. S."
+   ]
+  ],
+  "container": "Contributions to the Theory of Games (AM-28), Volume II",
+  "short": "",
+  "volume": "",
+  "issue": "",
+  "page": "307-318",
+  "year": 1953,
+  "type": "book-chapter",
+  "publisher": "Princeton University Press"
+ },
+ "grabisch": {
+  "doi": "10.1007/s001820050125",
+  "found": true,
+  "title": "An axiomatic approach to the concept of interaction among players in cooperative games",
+  "authors": [
+   [
+    "Grabisch",
+    "Michel"
+   ],
+   [
+    "Roubens",
+    "Marc"
+   ]
+  ],
+  "container": "International Journal of Game Theory",
+  "short": "",
+  "volume": "28",
+  "issue": "4",
+  "page": "547-565",
+  "year": 1999,
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC"
+ }
+}

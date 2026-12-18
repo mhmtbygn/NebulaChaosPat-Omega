@@ -1,0 +1,14 @@
+Item,Value,Role
+"a, b, λ","1, 1, 1","instability, short-wave dissipation, quadratic coupling"
+γ,0.5,tensor coupling
+"μ, η","0, 0",no stabiliser in the selected model (Section 4.3)
+"L, N, grid spacing","32, 64, 0.5","domain, grid, spacing"
+Retained modes,|n| ≤ 21 per axis,Galerkin band (2/3 rule); cubic term on 96 points
+Δt,0.2 (verification: 0.05),ETDRK4 step selected by the time-step study
+Scales s,"1, 2, 4 pixels","motif extraction, (σ, ρ) = (s, 2s)"
+τ,1.0,graph diffusion time
+Mean trace of every tensor,0.349,matched to the structure tensor of the region
+Seeds,"30 test, 10 development",tensor study; development seeds are disjoint
+Windows,t = 100–400; 80–200; 60–300,tensor study; ablation; regions and sensitivity
+Long runs,"t = 5,000, three seeds",ten models
+Statistics,"Friedman, Wilcoxon, Holm","bootstrap 95% CI, rank-biserial r"

@@ -1,0 +1,17 @@
+Test,Raw threshold bits,SHA-256 of a counter,PCG64
+Frequency (monobit),0/1 (0.00),1/1 (0.99),1/1 (0.99)
+Block frequency,0/1 (0.00),1/1 (0.98),1/1 (1.00)
+Cumulative sums,0/2 (0.00),2/2 (0.99),2/2 (0.98)
+Runs,0/1 (0.00),1/1 (0.98),1/1 (0.98)
+Longest run of ones,0/1 (0.00),1/1 (1.00),1/1 (0.98)
+Binary matrix rank,0/1 (0.00),1/1 (1.00),1/1 (0.99)
+Discrete Fourier transform,0/1 (0.00),1/1 (0.99),1/1 (0.99)
+Non-overlapping template,0/148 (0.00),144/148 (0.95),146/148 (0.96)
+Overlapping template,0/1 (0.00),1/1 (0.97),1/1 (0.99)
+Universal statistical,0/1 (0.00),1/1 (0.98),1/1 (0.99)
+Approximate entropy,0/1 (0.00),1/1 (0.98),1/1 (0.99)
+Random excursions,0/8 (0.00),8/8 (0.97),8/8 (0.98)
+Random excursions variant,18/18 (1.00),18/18 (0.97),18/18 (0.98)
+Serial,0/2 (0.00),2/2 (1.00),2/2 (0.99)
+Linear complexity,1/1 (0.99),1/1 (0.97),1/1 (1.00)
+All lines,19/188,184/188,186/188

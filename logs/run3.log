@@ -1,0 +1,64 @@
+=== tensors
+=== tensors done in 1894 s
+=== ablation
+=== ablation done in 839 s
+=== regions
+=== regions done in 422 s
+=== sensitivity
+=== sensitivity done in 421 s
+=== matching
+=== matching done in 203 s
+=== spectrum
+=== spectrum done in 408 s
+=== long
+  long chunk beta=0.0 t=500 50s
+  long chunk beta=0.0 t=500 51s
+  long chunk beta=0.0 t=1000 99s
+  long chunk beta=0.0 t=1000 99s
+  long chunk beta=0.0 t=1500 146s
+  long chunk beta=0.0 t=1500 148s
+  long chunk beta=0.0 t=2000 197s
+  long chunk beta=0.0 t=2000 200s
+  long chunk beta=0.0 t=2500 246s
+  long chunk beta=0.0 t=2500 248s
+  long chunk beta=0.0 t=3000 290s
+  long chunk beta=0.0 t=3000 291s
+  long chunk beta=0.0 t=3500 333s
+  long chunk beta=0.0 t=3500 334s
+  long chunk beta=0.0 t=4000 373s
+  long chunk beta=0.0 t=4000 375s
+  long chunk beta=0.0 t=4500 414s
+  long chunk beta=0.0 t=4500 415s
+  long chunk beta=0.0 t=5000 454s
+  long chunk beta=0.0 t=5000 457s
+  long chunk beta=0.5 t=500 21s
+  long chunk beta=0.0 t=500 24s
+  long chunk beta=0.5 t=1000 41s
+  long chunk beta=0.0 t=1000 49s
+  long chunk beta=0.5 t=1500 62s
+  long chunk beta=0.0 t=1500 74s
+  long chunk beta=0.5 t=2000 83s
+  long chunk beta=0.0 t=2000 99s
+  long chunk beta=0.5 t=2500 104s
+  long chunk beta=0.0 t=2500 124s
+  long chunk beta=0.5 t=3000 125s
+  long chunk beta=0.5 t=3500 146s
+  long chunk beta=0.0 t=3000 149s
+  long chunk beta=0.5 t=4000 166s
+  long chunk beta=0.0 t=3500 173s
+  long chunk beta=0.5 t=4500 187s
+  long chunk beta=0.0 t=4000 197s
+  long chunk beta=0.5 t=5000 207s
+  long chunk beta=0.0 t=4500 221s
+  long chunk beta=0.0 t=5000 244s
+=== long done in 700 s
+=== cci
+=== cci done in 1199 s
+=== bits
+=== bits done in 349 s
+=== explain
+=== explain done in 4 s
+=== bound
+=== bound done in 505 s
+=== transfer
+=== transfer done in 6 s

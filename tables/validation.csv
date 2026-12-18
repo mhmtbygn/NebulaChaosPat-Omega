@@ -1,0 +1,22 @@
+Test,Check,Result,Tolerance (fixed beforehand),Outcome
+V01,"Fourier differentiation (both axes, Laplacian, band edge)",2.0e-13,1e-12,PASS
+V02,"Hermitian symmetry at the initial state, the ETDRK4 stages and every step (2000 steps)","defect 0e+00 (initial, stages, 2000 steps)",1e-14,PASS
+V03,Parseval identity and physical against Fourier energy,1.1e-16,1e-12,PASS
+V04,"Mean conservation (ETDRK4, T = 200; IMEX-CNAB2, T = 20)",ETDRK4 2.1e-17; CNAB2 3.3e-17,1e-12,PASS
+V05,Energy balance: budget terms against <u u_t> and against dE/dt,identity 9.6e-17; dE/dt 4.1e-14,"[1e-12, 1e-06]",PASS
+V06,Anisotropic diffusion: mode decay and Gaussian covariance Sigma0 + 2 gamma A t,mode 1.8e-14; covariance 1.8e-10,"[1e-08, 1e-06]",PASS
+V07,Constant-tensor dispersion relation at four modes,5.5e-12,1e-06,PASS
+V08,"Variable-tensor spectral bound, operator symmetry and dissipativity of the tensor term","ST 0.2294 in [0.0781, 0.2500]; FULL 0.2150 in [0.1218, 0.2420]; symmetry 4e-16","[1e-10, 1e-10]",PASS
+V09,"Manufactured solution of the full equation (variable tensor, damping, cubic term)",5.6e-13,1e-06,PASS
+V10,"Grid convergence (N = 12, 16, 24, 32; spectral decay)","N=12: 2.6e-03, N=16: 2.1e-05, N=24: 9.4e-08, N=32: 1.2e-11",1e-06,PASS
+V11,Time-step convergence: observed order of ETDRK4 and IMEX-CNAB2,ETDRK4 order 4.00; CNAB2 order 2.00,"[[3.7, 4.5], [1.8, 2.3]]",PASS
+V12,"Rotational consistency: transposition, reflection and 90-degree rotation of field and tensor (T = 20)",9.4e-16,1e-09,PASS
+V14a,"Independent solver agreement, trajectories (T = 10): ETDRK4, IMEX-CNAB2 and the FFT-free DOP853 reference",ETDRK4 2.1e-10; CNAB2 9.6e-07,"[1e-06, 0.001]",PASS
+V15,Nonlinear aliasing: quadratic term (2/3 rule) and cubic term (3N/2 padding) against a 4N grid,quadratic 6.4e-16; cubic 8.7e-16 (unpadded 0.23),1e-12,PASS
+V16,"ETDRK4 coefficients: real, accurate against 40-digit evaluation, bounded propagator",4.5e-13,1e-12,PASS
+V17,Unprotected half-spectrum integration: anti-Hermitian ghost grows at the linear rate and triggers a spurious collapse flag,KS: rate 0.2363 vs 0.2363; NITE-ST: rate 0.1963 vs 0.1963; NITE-ST mu=0.1: rate 0.0963 vs 0.0963,0.02,PASS
+V19,Largest exponent: tangent map against finite differences,2.7e-10,0.001,PASS
+V20,"Positive semidefinite tensors, trace matching, non-negative mass-conserving graph kernel, dynamic tensor",min eigenvalue -5.6e-17,1e-12,PASS
+V13,"Long-term numerical stability to t = 5000 (KS, NITE with structure tensor, NITE-Omega with M8 and mu = 0.1; seed 1)",finite to t = 5000; defect 0e+00; E max/median 2.03,T 5000; hermitian 1e-14; parseval 1e-12; mean 1e-10; energy_max_over_median 10.0,PASS
+V14b,"Independent solver agreement, statistics over t = 100-1100 (four seeds): energy and shell spectrum (|k| <= 1.4)","KS: dE 0.7 %, spectrum 0.011 dex; NITE-ST: dE 1.3 %, spectrum 0.010 dex",mean_energy_rel 0.05; energy_std_rel 0.25; spectrum_dex 0.15,PASS
+V21,"Time-step independence of the statistics: steps 0.1 and 0.2 against 0.05 (KS, NITE, feedback model; four seeds, t = 100-700)","at 0.2: energy 1.8 %, spectrum 0.021 dex, exponent 0.0076; selected step 0.2",mean_energy_rel 0.05; energy_std_rel 0.25; spectrum_dex 0.15; exponent_abs 0.02,PASS

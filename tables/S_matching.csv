@@ -1,0 +1,9 @@
+Matching,Tensor,Q_obs,"Full minus tensor, median [95% CI]",Adjusted P
+frobenius,Full proposed,0.056 ± 0.016,—,—
+frobenius,Structure tensor,0.088 ± 0.015,"-0.032 [-0.046, -0.015]",< 0.001
+frobenius,Original M8,0.062 ± 0.015,"-0.009 [-0.016, 0.003]",0.248
+frobenius,Multiscale motif,0.049 ± 0.017,"0.008 [-0.007, 0.023]",0.248
+spectral,Full proposed,0.063 ± 0.015,—,—
+spectral,Structure tensor,0.088 ± 0.015,"-0.027 [-0.036, -0.020]",< 0.001
+spectral,Original M8,0.067 ± 0.014,"-0.004 [-0.015, 0.008]",0.280
+spectral,Multiscale motif,0.045 ± 0.016,"0.016 [0.009, 0.031]",< 0.001

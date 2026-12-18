@@ -1,0 +1,4 @@
+Model,Largest linear rate on kx = 0,Fitted growth rate of the anti-Hermitian part,Spurious collapse flag at t,Physical high-wavenumber share at the flag,Physical energy at the flag,Last finite t (unprotected),Protected solver at t = 5000
+KS,0.2363,0.2363,210,1.6e-04,7.24,340,"finite, defect 0"
+NITE-ST,0.1963,0.1963,250,5.9e-05,5.69,420,"finite, defect 0"
+NITE-ST mu=0.1,0.0963,0.0963,480,2.3e-05,3.17,840,"finite, defect 0"

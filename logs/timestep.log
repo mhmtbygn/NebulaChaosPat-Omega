@@ -1,0 +1,12 @@
+=== timestep
+KS 0.05 E 6.609 dE 0.000 dStd 0.000 dex 0.000 lam 0.1880 dlam 0.0000 PASS
+NITE (structure tensor) 0.05 E 5.865 dE 0.000 dStd 0.000 dex 0.000 lam 0.1570 dlam 0.0000 PASS
+Full + dynamic feedback 0.05 E 5.673 dE 0.000 dStd 0.000 dex 0.000 lam 0.1719 dlam 0.0000 PASS
+KS 0.1 E 6.557 dE 0.008 dStd 0.001 dex 0.016 lam 0.1869 dlam 0.0011 PASS
+NITE (structure tensor) 0.1 E 5.814 dE 0.009 dStd 0.069 dex 0.023 lam 0.1605 dlam 0.0035 PASS
+Full + dynamic feedback 0.1 E 5.742 dE 0.012 dStd 0.011 dex 0.015 lam 0.1654 dlam 0.0066 PASS
+KS 0.2 E 6.505 dE 0.016 dStd 0.038 dex 0.021 lam 0.1900 dlam 0.0020 PASS
+NITE (structure tensor) 0.2 E 5.907 dE 0.007 dStd 0.041 dex 0.015 lam 0.1646 dlam 0.0076 PASS
+Full + dynamic feedback 0.2 E 5.776 dE 0.018 dStd 0.035 dex 0.016 lam 0.1691 dlam 0.0028 PASS
+production dt 0.2
+=== timestep done in 232 s

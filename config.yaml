@@ -1,0 +1,140 @@
+# NebulaChaosPat-Omega configuration.  Every tolerance, rule and seed list below was fixed before the runs of the
+# analysis that it governs, and no value was changed after results were seen.  Status of each analysis:
+#   fixed       - validation suite, tensor study, ablations, attribution, held-out regions, motif-gating test and the
+#                 confirmation hypotheses H1-H3 (written here before the confirmation runs);
+#   post hoc    - audits computed from archived runs after the original results were known (D2 sensitivity check,
+#                 field and seed omission, fields without invalid pixels, aligned motif minus product-weight tensor,
+#                 robustness of the linear association);
+#   revision    - controls R1-R7 in src/experiments_revision.py (resolution-matched tensors, six alignment indices,
+#                 IAAFT surrogate, time step, grid, Shapley with 20 seeds, finite-time response, collapse timing),
+#                 specified before they were run but after the original results were known.
+# The register of all analyses is Table S46 of the supplementary material.
+model: {a: 1.0, b: 1.0, lambda: 1.0, gamma: 0.5, L: 32.0, N: 64, dt: 0.05, dealias: "2/3 band (|n| <= 21), 3N/2 padding for the cubic term"}
+initial_condition: {observation_weight: 0.1, noise_weight: 0.01, random_weight: 0.1}
+observation:
+  crab: {file: data/observation_crab.npz, downsample: 8, clip_percentiles: [0.5, 99.5]}
+  roi_size: 128
+  roi_grid_origin: [64, 64]                 # tiles start at 64 + 128 i
+  development_roi: [192, 576]               # rows 192-320, columns 576-704
+  test_roi_rule: "tiles with the largest share of pixels above the signal threshold (five for the Crab image, three per further observation); ties are broken by the larger intensity standard deviation"
+structure_tensor: {sigma: 1.0, rho: 2.0}
+motif: {scales: [1.0, 2.0, 4.0], graph_tau: 1.0, graph_blur: 4.0, smoothing_sigma: 1.0, matching: trace}
+feedback: {beta_candidates: [0.25, 0.5], rho: 1.0, eps: 1.0e-3}
+
+validation_tolerances:
+  V01_fourier_differentiation: 1.0e-12
+  V02_hermitian_defect: 1.0e-14
+  V03_parseval: 1.0e-12
+  V04_mean_drift: 1.0e-12
+  V05_energy_identity: 1.0e-12             # sum of budget terms against <u u_t>
+  V05_energy_time_derivative: 1.0e-6       # against a 5-point finite difference of E(t)
+  V06_anisotropic_diffusion_mode: 1.0e-8
+  V06_anisotropic_diffusion_covariance: 1.0e-6
+  V07_dispersion_relation: 1.0e-6
+  V08_operator_symmetry: 1.0e-10
+  V08_bound_slack: 1.0e-10
+  V09_manufactured_solution: 1.0e-6        # ETDRK4, N = 64, dt = 0.01, T = 1
+  V10_grid_convergence_final: 1.0e-6       # error at N = 32, monotone decrease over N = 12, 16, 24, 32
+  V11_order_etdrk4: [3.7, 4.5]
+  V11_order_cnab2: [1.8, 2.3]
+  V12_rotation: 1.0e-9
+  V13_long_run: {T: 5000, hermitian: 1.0e-14, parseval: 1.0e-12, mean: 1.0e-10, energy_max_over_median: 10.0}
+  V14_etdrk4_vs_reference: 1.0e-6
+  V14_cnab2_vs_reference: 1.0e-3
+  V14_statistical: {mean_energy_rel: 0.05, energy_std_rel: 0.25, spectrum_dex: 0.15}
+  V15_aliasing: 1.0e-12
+  V16_etdrk4_coefficients: 1.0e-12
+  V17_ghost_rate_rel: 0.02                 # fitted ghost growth rate against the largest linear rate on kx = 0
+  V19_tangent_vs_finite_difference: 1.0e-3
+  V20_psd: 1.0e-12
+  V21_time_step: {mean_energy_rel: 0.05, energy_std_rel: 0.25, spectrum_dex: 0.15, exponent_abs: 0.02}   # same statistical tolerances as V14
+
+regime_rule: {rate_stationary: 1.0e-4, variation_stationary: 1.0e-3, exponent_floor: 0.01, autocorr_regular: 0.5,
+              recurrence_regular: 0.01, entropy_drop: 0.5, votes_needed: 4}
+checkpoints: [40, 160, 400, 520, 600, 1000, 1500, 3000, 5000]
+
+time_step_rule: >
+  Production runs use the largest step of 0.2, 0.1 and 0.05 for which the statistics of KS, of NITE with the
+  structure tensor and of the feedback model agree with those at 0.05 within the V21 tolerances (four seeds,
+  t = 100-700), all runs stay finite and the Hermitian defect is zero.  The verification suite itself and the
+  absorbing-bound check use 0.05.
+stabiliser_rule: >
+  The unstabilised model is kept if, in every seed, the field stays finite, the energy stays within a factor of
+  ten of its median and the last window is classified chaotic (finite-time).  Otherwise the smallest linear
+  damping that satisfies the three conditions is selected; cubic saturation is considered only if no damping
+  qualifies.
+feedback_rule: >
+  Dynamic feedback enters the final model only if, on the development seeds, it raises the primary outcome
+  against the static full tensor (paired Wilcoxon P < 0.05, positive median difference) without loss of
+  boundedness.
+
+outcomes:
+  primary: "Q_obs: alignment of simulated iso-lines with the observed structure-tensor orientation (common reference for all models)"
+  secondary: ["Q_raw: alignment with the unsmoothed observed gradient", "largest Lyapunov exponent", "mean energy", "tensor dissipation share", "R_own (own-tensor imprint, reported for continuity only)"]
+seeds: {development: "1001-1010", test: "1-30", long_runs: "1-3", stabilisers: "1-10", rois: "1-10", bits: "5001-5128"}
+windows: {tensor_study: [100, 400], ablation: [80, 200], roi_study: [60, 300], stabilisers: [100, 1000], sample_every: 5.0}
+statistics: {omnibus: friedman, pairwise: wilcoxon_signed_rank, correction: holm, bootstrap_resamples: 10000,
+             paired_effect: matched_pairs_rank_biserial, unpaired_effect: cliffs_delta, alpha: 0.05, unit_of_replication: seed}
+cci: {window: 64, surrogates: 19, surrogate: IAAFT}
+bits: {n_trajectories: 128, t_start: 100, t_end: 1100, frame_interval: 1.0, grid_step: 2}
+
+# ---- Additions made after the primary analysis.  They are not pre-specified and are labelled as such.
+exploratory:
+  product_weights: >
+    Full tensor with the product of the six weight factors instead of their mean (adaptive_tensor.weights, mode
+    'product').  Defined after the tensor study was analysed.  Run on test seeds 1-30 (both initial states),
+    under Frobenius matching (seeds 1-30) and on every region of the region study (seeds 1-10, random initial
+    states, t = 60-300).  Only the independent regions are read as a test of this variant.
+nist_sp800_22: {sequences: 100, bits_per_sequence: 1000000, alpha: 0.01, uniformity_threshold: 1.0e-4,
+                block_frequency_M: 128, template_length: 9, linear_complexity_M: 500, serial_m: 16,
+                approximate_entropy_m: 10, min_cycles_excursions: 500,
+                note: "independent implementation (src/nist_sp800_22.py); the executable of NIST was not run"}
+
+# ---- Second set of additions (robustness, attribution and a pre-specified test of motif gating).
+# The rules below were written before any of these runs was started.
+robustness:
+  resolution: {grids: [[64, 32.0, 0.2], [128, 32.0, 0.1], [256, 32.0, 0.05], [128, 64.0, 0.2]],        # N, L, time step
+               seeds: "1-10 (1-4 for N = 256)", window: [100, 400], window_256: [100, 300], initial_state: random,
+               models: ["No tensor", "Structure tensor", "Full proposed"],
+               note: "the tensor of the 64-point grid is interpolated linearly (periodic) to finer grids and tiled 2 x 2 for L = 64; Q_obs is evaluated on the 64-point grid after spectral truncation"}
+  parameters: {factors: {a: [0.8, 1.2], b: [0.8, 1.2], lambda: [0.5, 2.0]}, seeds: "1-10", window: [100, 400], initial_state: random}
+attribution:
+  shapley: {game: "v(S) = Q_obs with the tensor restricted to the families in S, common factor kappa_0 of the full tensor kept (no re-matching)",
+            players: "families with a non-zero share of the tensor trace in the region", coalitions: all, initial_state: random, window: [60, 300],
+            regions: ["Crab development (seeds 1-10)", "Crab test 1 (seeds 1-8)", "Horsehead test 1 (seeds 1-8)", "W5 test 1 (seeds 1-8)"]}
+  local_maps: {models: ["No tensor", "Structure tensor", "Full proposed"], seeds: "1-30", window: [100, 400], initial_state: random, null: "200 circular shifts of the tensor map"}
+aligned_motif_test:
+  aligned_motif_tensor: "product-weight graph tensor restricted to the families whose operators lie along the observed direction (filament, edge, flow); trace-matched"
+  control: "concentrated structure tensor G_1 * (c^p e e^T), trace-matched, with p chosen by bisection so that its concentration rho = sqrt(<||A||_F^2>) / <tr A> equals that of the aligned motif tensor in the same region"
+  primary_contrast: "aligned motif tensor minus concentrated structure tensor, Q_obs, eleven independent regions (seeds 1-10, random initial states, t = 60-300)"
+  decision_rule: >
+    Motif gating is judged to add alignment beyond concentration only if the region medians of the primary contrast
+    are positive in a sign test (P < 0.05) and the hierarchical bootstrap interval of the mean contrast excludes zero.
+    The contrast against the unmodified structure tensor is secondary.  The development region is reported but not used for the decision.
+  further_tensors: >
+    Coherence-weighted structure tensor c S and hybrid c tr(P) S (S smoothed structure tensor, c reference coherence,
+    P product-weight motif tensor), trace-matched, and versions of the hybrid and of the aligned motif tensor matched
+    to the root-mean-square Frobenius norm of S.  Their contrasts are exploratory and are reported for Q_obs and Q_raw.
+  fine_scale_control: "structure tensors with integration scale rho = 1 and 0.5 (instead of 2), trace-matched; added after the gating test showed a gain of the motif tensors on Q_raw, to test whether that gain is an effect of spatial scale alone (exploratory)"
+  refinement: "deterministic short-time refinement (T = 2, time step 0.0125) on 64, 96, 128, 192 and 256 points against the finest grid"
+region_statistics: {multiplicity: "Holm adjustment across the regions for every per-region contrast",
+                    hierarchical_bootstrap: "observations, regions within observation and seeds within region resampled (10000 resamples)",
+                    random_intercept_model: "paired difference = mean + region effect + residual, balanced one-way random-effects estimators, t interval with (regions - 1) degrees of freedom"}
+
+# ---- Confirmation on independent fields.  Hypotheses and decision rule written before these runs were started,
+# from the results of the eleven regions (results/aligned_study.json).
+confirmation_fields:
+  data: "16 AllWISE W3 (12 micron) cutouts of 256 x 256 pixels and 1 degree (CDS hips2fits), one per sky position; central 128 x 128 pixels"
+  preprocessing: "invalid pixels replaced by the nearest finite value; clipping at the 0.5th and 99.5th percentiles of the cutout; rescaling to [0, 1]"
+  design: {seeds: "1-10", initial_state: random, window: [60, 300], unit: field}
+  configurations: ["No tensor", "Structure tensor", "Original M8", "Full proposed", "Full, product weights", "Aligned motif", "Concentrated ST", "Coherence-weighted ST", "Hybrid",
+                   "Aligned motif (RMS-matched)", "Hybrid (RMS-matched)", "Fine-scale ST (rho = 1)"]
+  hypotheses:
+    H1: "aligned motif tensor minus concentrated structure tensor, Q_raw, is positive"
+    H2: "hybrid minus structure tensor, Q_raw, is positive"
+    H3: "full proposed minus structure tensor, Q_obs, is negative"
+  decision_rule: >
+    A hypothesis is confirmed if the exact two-sided sign test over the 16 field medians gives P < 0.05 after Holm
+    adjustment across the three hypotheses, in the stated direction, and the bootstrap 95% interval of the mean
+    difference (fields and seeds resampled) excludes zero.  All other contrasts on these fields are exploratory.
+

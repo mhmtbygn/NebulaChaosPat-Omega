@@ -109,7 +109,9 @@ local iso-intensity direction and n = (−sin φ, cos φ) its normal. The state 
 
 ## Licence
 
-Not yet chosen by the authors.
+The code is released under the MIT License (`LICENSE`), copyright 2026 Mehmet Baygin, Sengul Dogan and Turker
+Tuncer. The observation files in `data/` are third-party products and are not covered by this licence; they
+remain subject to the terms and credit requirements of their providers (see Data above).
 
 ## Post-hoc audit of the archived runs
 

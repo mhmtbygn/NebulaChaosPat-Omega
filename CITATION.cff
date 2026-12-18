@@ -13,4 +13,5 @@ authors:
     given-names: Turker
     affiliation: "Department of Digital Forensics Engineering, Technology Faculty, Fırat University, Elazığ, Türkiye"
 date-released: "2026-12-18"
-license: "TO-BE-CHOSEN-BY-AUTHORS"
+license: MIT
+repository-code: "https://github.com/mhmtbygn/NebulaChaosPat-Omega"

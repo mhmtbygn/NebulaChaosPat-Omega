@@ -1,6 +1,6 @@
 # Reproducibility report
 
-Generated 2026-12-18 07:18 UTC.
+Generated 2026-12-18 07:22 UTC.
 
 ## Environment (manifest-generation host, not original simulation environment)
 
@@ -90,4 +90,4 @@ All random draws are seeded (config.yaml). Trajectories are deterministic for a 
 
 ## File manifest
 
-SHA256SUMS.txt lists 253 files.
+SHA256SUMS.txt lists 254 files.
